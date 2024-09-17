@@ -1,6 +1,6 @@
 # Roles and tasks
 - Anna Borosh (@anna.borosh):
-- Harin Lee (@):
+- Harin Lee (@harin.lee):
 - Theo Guilbert-Hattermann (@theo.henri.guilbert-hattermann):
 - Hanna Junk (@hanna.junk):
 
@@ -26,5 +26,25 @@
 3. During design and development: interactive prototypes
 4. In the end: final demonstration
 
-TODO:
-PP4 - PP13
+# Customer acceptance of proposed solution
+TODO: How do you determine that the customer is accepting your solution proposal (PP4)
+
+# Internal solution building
+TODO: How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc.) (PP5)
+
+# Definition of done for deliverables
+TODO: When do you consider something ready to be delivered to the customer for review (PP6)
+
+# Feedback gathering 
+TODO: How do you gather feedback from the customer and/or end users (PP7)
+
+# Definition of done for tasks
+TODO: What is the definition of DONE on a task (PP8)
+
+# Task overview
+TODO: List of all tasks you currently foresee need to be delivered in order to complete the project (PP9)
+Tasks are planned into iterations, given priorities, have assignees, and they contain initial estimation about the amount of work involved. (PP10)
+Tasks should have descriptions, and the latter should be understandable. (PP11)
+The tasks and their deliverables for the second iteration (at least) must be detailed in your Issue Board. (PP12)
+The tasks of the second iteration are defined at the proper level of granularity (90% of tasks take less than 16 hours, no task is larger than 40 hours). (PP13)
+
