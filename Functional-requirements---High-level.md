@@ -1,28 +1,78 @@
 ---
 title: Functional requirements - High level
 ---
-TODO
-
 **Must have**
-1. Feature 1
-    1. Req/ User story 1
+---
+1. Filtering and Search for Activities
+    1. As a user, I want to send a search request so that I receive a list of suitable activities.
         - [link to Use Case, e.g. UC4]
         - [link to Issue Tracker, e.g. #5]
-        - Status: done / ...
-    2. Req/ User story 2
-2. Feature 2
-    1. Req/ User story
-n. Feature n
+        - Status: backlog
+    2. As a user, I want to search for all available activities so that I do not limit the recommendations.
+    3. As a user, I want to change filters after committing the search request so that I can add or delete filters on the go.
+    
+2. Viewing Activities
+    1. As a user, I want to access a short description of a recommended activity so that I can retrieve more information about it.
+    2. As a user, I want to access up-to-date information about opening hours so that I can plan my trip accordingly.
+    3. As a user, I want to see the location of an activity on Google Maps so that I can plan my trip.
+    
+3. User Account Management
+    1. As a user, I want to be able to sign up to the system via Google, Facebook or email so that I can make my own profile on the website.
+    2. As a registered user, I want to log in to the system so that I manage my bookmarked activities.
+    3. As a registered user, I want to log out of my account so that I can ensure my personal information and preferences remain secure.
+    4. As a registered user, I want to update my profile information so that it stays up to date. 
+    5. As a registered user, I want to reset my password in case I forget it so that I can regain access to my account.
+    6. As a registered user, I want to delete my account, so that my data is not stored in the system anymore.
+    
+4. Privacy/ Security
+    1. As a registered user, I want to view the website's privacy policy and terms of service so that I understand how my data is being used.
+    2. As a user, I want to be able to accept/ decline cookies so that I keep control of it.
 
 **Should-have**
-1. Feature
-2. Feature
+---
+1. Recommendation Engine (Basic Version)
+    1. As a user, I want to specify qualifiers (season, duration, transportation preference, interests, areas and potential limitations, and budget) so that the recommendations suit my interests.
+    2. As a registered user, I want to mark which activities I have done afterwards so that I can get recommendations based on my previous behavior.
+ 
+2. Bookmarks Management
+    1. As a registered user, I want to mark my favorite activities from the list with a bookmark, so that I don’t loose track of them.
+    2. As a registered user, I want to mark a favorite activity from the detailed view with a bookmark, so that I can return to it later. 
+    3. As a registered user, I want to see all my bookmarks in a list so that I can keep overview of them.
+    4. As a registered user, I want to select bookmarks from the list so that I can delete them from the list or add them to a planned trip.
+    5. As a registered user, I want to save my bookmarks in different planned trips so that I can group them for different purposes.
+    
+3. Planning and Building Trips
+    1. As a registered user, I want to save several planned trips in “My trips” so that I can choose later the one that suits me best.
+    2. As a registered user, I want to see my past and planned trips so that I know what I already did and what is still to come.
+    3. As a registered user, I want to plan a route for a chosen trip with Google Maps, so that I visualize my trip.
+    
+4. User Experience
+    1. As a user, I want to see a picture for each activity so that I get an impression of what to expect from it. 
+    2. As a user I want to change the language between English, Estonian and Finnish so that I can understand all the information in my preferred language.
+    3. As a user, I want to view 10 most popular activities on the home page, so that I can easily find and explore trending options.
 
 **Could-have**
-1. Feature
-2. Feature
+---
+1. Ratings 
+    1. As a registered user, I want to rate an activity with up to five stars so that I can get personalized recommendations based on my previous experiences.
+    2. As a registered user, I want to mark which stories I like (thumbs up) so that I can get personalized recommendations based on my interests.
+2. Story Telling
+    1. As a user, I want to see recommended stories on the home page so that I can quickly discover relevant content that matches my interests.
+3. Additional Features
+    1. As a user, I want to get informed about tram lines and tram tram stops so that I can explore the city via tram.
+    2. As a user, I want to access podcasts from locals so that I can learn about authentic experiences.
+    3. As a user, I want to check the FAQ so that I can get answers to the most asked questions.
 
 **Won't have**
-1. Feature
-2. Feature
+---
+1. Recommendation Engine (Advanced Features)
+    1. As a registered user, I want to discover stories and activities according to my age so that the recommendations are adapted to me.
+    
+2. Multiple Language Support
+    1. As a user I want to change the language to other languages than English, Estonian and Finnish so that I can understand all the information in my preferred language.
+
+3. Content Creation and Management
+    1. As a writer, I want to create and save drafts of my articles so that I can refine my content before submitting the draft.
+    2. As a content moderator, I want to review and approve or reject writers' submissions so that only appropriate content is published on the platform.
+    3. As a content moderator, I want to optimize my articles for search engines during the draft phase so that they can rank higher in search results once published.
 
