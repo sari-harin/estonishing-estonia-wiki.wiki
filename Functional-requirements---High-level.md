@@ -1,6 +1,7 @@
 ---
 title: Functional requirements - High level
 ---
+
 **Must have**
 ---
 1. Filtering and Search for Activities
@@ -56,8 +57,10 @@ title: Functional requirements - High level
 1. Ratings 
     1. As a registered user, I want to rate an activity with up to five stars so that I can get personalized recommendations based on my previous experiences.
     2. As a registered user, I want to mark which stories I like (thumbs up) so that I can get personalized recommendations based on my interests.
+    
 2. Story Telling
     1. As a user, I want to see recommended stories on the home page so that I can quickly discover relevant content that matches my interests.
+   
 3. Additional Features
     1. As a user, I want to get informed about tram lines and tram tram stops so that I can explore the city via tram.
     2. As a user, I want to access podcasts from locals so that I can learn about authentic experiences.
