@@ -2,6 +2,7 @@
 title: Functional requirements - High level
 ---
 
+
 **Must have**
 ---
 1. Filtering and Search for Activities
@@ -16,16 +17,18 @@ title: Functional requirements - High level
     1. As a user, I want to access a short description of a recommended activity so that I can retrieve more information about it.
     2. As a user, I want to access up-to-date information about opening hours so that I can plan my trip accordingly.
     3. As a user, I want to see the location of an activity on Google Maps so that I can plan my trip.
-    
-3. User Account Management
+
+3. Account Creation
     1. As a user, I want to be able to sign up to the system via Google, Facebook or email so that I can make my own profile on the website.
-    2. As a registered user, I want to log in to the system so that I manage my bookmarked activities.
-    3. As a registered user, I want to log out of my account so that I can ensure my personal information and preferences remain secure.
-    4. As a registered user, I want to update my profile information so that it stays up to date. 
-    5. As a registered user, I want to reset my password in case I forget it so that I can regain access to my account.
-    6. As a registered user, I want to delete my account, so that my data is not stored in the system anymore.
     
-4. Privacy/ Security
+4. User Account Management
+    1. As a registered user, I want to log in to the system so that I manage my bookmarked activities.
+    2. As a registered user, I want to log out of my account so that I can ensure my personal information and preferences remain secure.
+    3. As a registered user, I want to update my profile information so that it stays up to date. 
+    4. As a registered user, I want to reset my password in case I forget it so that I can regain access to my account.
+    5. As a registered user, I want to delete my account, so that my data is not stored in the system anymore.
+    
+5. Privacy/ Security
     1. As a registered user, I want to view the website's privacy policy and terms of service so that I understand how my data is being used.
     2. As a user, I want to be able to accept/ decline cookies so that I keep control of it.
 
