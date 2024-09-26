@@ -1,8 +1,8 @@
 # Roles and tasks
-- Anna Borosh (@anna.borosh):
-- Harin Lee (@harin.lee):
-- Theo Guilbert-Hattermann (@theo.henri.guilbert-hattermann):
-- Hanna Junk (@hanna.junk):
+- Anna Borosh (@anna.borosh): Project Manager, Requirements Engineer, Designer, Tester
+- Harin Lee (@harin.lee): Lead Programmer, Requirements Engineer, Tester
+- Theo Guilbert-Hattermann (@theo.henri.guilbert-hattermann): 
+- Hanna Junk (@hanna.junk): Lead Requirements Engineer, Programmer, Designer, Tester
 
 # Communication means
 ## Between members
@@ -10,7 +10,7 @@
 | ---- | ---- | ---- |
 | In-person meetings | Tuesdays, 10-12 am | yes (study room) |
 | Whatsapp Group | asynchronous | no |
-| E-Mail | asyschronous | no |
+| Email | asyschronous | no |
 | notion | asynchronous | no |
 | google docs | asynchronous | no | 
 
@@ -18,7 +18,7 @@
 | Type | Time | Same place? |
 | ---- | ---- | ----- |
 | google meet | tba | no |
-| ... | asynchronous | no | 
+| Email | asynchronous | no | 
 
 #  How will the customer understand the product?
 1. Kickoff meeting and requirements gathering: sitemap outline, main feature list
