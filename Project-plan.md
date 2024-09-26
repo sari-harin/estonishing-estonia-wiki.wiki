@@ -57,9 +57,9 @@ Something is considered ready to be delivered to the customer for review when it
 ## Feedback gathering 
 **How do you gather feedback from the customer and/or end users?**
 
-*Customer Feedback* - schedule fedback meeting after major milestones.
+*Customer Feedback* - schedule feedback meeting after major milestones.
 
-*End-User Feedback* - conduct usability tests. 
+*End-User Feedback* - conduct usability tests and gather input through surveys.
 
 ## Definition of done for tasks
 TODO: What is the definition of DONE on a task (PP8)
