@@ -1,14 +1,16 @@
 # Questions and answers
 | Question                                                               | Response |
 | ---------------------------------------------------------------------- | -------  |
-| What is the product to be developed?                                   | ...      |
-| What type of application will it be?                                   |          |
-| What will the system allow its users to achieve?                       |          |
-| What makes this product different from competing products?             |          |
-| Why should customers buy this product?                                 |          |
-| What problem it will solve or what opportunity is it meant to exploit? |          |
-| Who are the target customers and users ?                               |          |
-| Who are the stakeholders?                                              |          |
+| What is the product to be developed?                                   | Estonishing Estonia, a website for promoting tourism in Estonia      |
+| What type of application will it be?                                   | Mobile-responsive web frontend         |
+| What will the system allow its users to achieve?                       | Discover recommended activities and plan their trip to Estonia, learn about the culture and explore hidden gems across the country via podcasts and stories.         |
+| What makes this product different from competing products?             | It focuses on providing a local perspective while also creating a comprehensive and user-friendly online resource.         |
+| Why should customers buy this product?                                 | It is a website that enables users to explore Estonia in an individual and suitable way.         |
+| What problem it will solve or what opportunity is it meant to exploit? | It will adress the lack of comprehensive and user-friendly online resources that include local perspectives for potential tourists interested in Estonia.         |
+| Who are the target customers and users ?                               | - Dreamers: people who are thinking about travelling to Estonia
+- Virtual travellers: people who want to get information about the country and its culture without being there physically
+- Tourists + locals: people who are in the country and want to explore different places         |
+| Who are the stakeholders?                                              | Customer, Development team, End user, Writer, Content moderator         |
 
 # Summary
 FOR (target customer) WHO (statement of the need or opportunity) The (PRODUCT NAME) is a (product category) THAT (key benefit, compelling reason to buy). UNLIKE (primary competitive alternative) OUR PRODUCT (statement of primary differentiation).
