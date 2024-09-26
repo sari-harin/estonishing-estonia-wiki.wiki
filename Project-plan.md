@@ -33,7 +33,13 @@
 We will send them the finalized list of functional and non-functional requirements. Once the customer reviews and confirms this list via email, this serves as their acceptance of our proposed solution for this iteration. We will clearly communicate that wireframes and prototypes will be created and reviewed in the second iteration. This confirmation will act as informal approval, allowing us to proceed with development in line with the agreed features.
 
 ## Internal solution building
-TODO: How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc.) (PP5)
+**How you are internally going to build the accepted solution?**
+1. Task Assignments: Mainly the project manager assigns tasks based on team skills.
+2. Implementation: Each team member works on their assigned tasks (front-end, back-end, etc.).
+3. Testing: Developers write tests for the features they implement.
+4. Code Review: All code is reviewed by at least one other team member before being merged.
+5. Verification: The team verifies that all requirements are met before delivery.
+6. Validation: The customers validate the final product through feedback.
 
 ## Definition of done for deliverables
 TODO: When do you consider something ready to be delivered to the customer for review (PP6)
