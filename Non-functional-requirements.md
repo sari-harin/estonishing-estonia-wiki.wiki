@@ -16,17 +16,17 @@
 
 **Should have**
 ---
-1. Availability
+4. Availability
    1. As a user, I want the website to be available 99.9% of the time, so I can always access it when I need to.
    2. As an admin, I want to notify users at least 24 hours in advance of any maintenance, so they are informed about downtime.
 
 
 **Could have**
 ---
-1. Language Support
+5. Language Support
     1. As a user, I want the website to be available in three languages (English, Estonian, and Finnish), so I can use it in my preferred language.
 
 **Won't have**
 ---
-1. Scalability
+6. Scalability
    1. As an admin, I want the website to have the potential to grow to 10.000 users in the future, so that it can expand as needed.
