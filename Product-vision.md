@@ -11,4 +11,4 @@
 | Who are the stakeholders?                                              | Customer, Development team, End user, Writer, Content moderator         |
 
 # Summary
-**For** potential travelers **who** interested in exploring Estonia. *Estonishing Estonia* is a mobile-responsive website **that** allows users to discover and plan your trip to Estonia with personalized activities, cultural insights through stories and podcasts. **Unlike** existing alternatives, **our product** focuses on providing a local perspective while also creating a comprehensive and user-friendly online resource.
+**For** potential travelers **who** are interested in exploring Estonia, *Estonishing Estonia* is a mobile-responsive website **that** allows users to discover and plan their trip to Estonia with personalized activities, cultural insights through stories and podcasts. **Unlike** existing alternatives, **our product** focuses on providing a local perspective while also creating a comprehensive and user-friendly online resource.
