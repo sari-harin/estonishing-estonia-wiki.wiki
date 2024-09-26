@@ -21,7 +21,9 @@
 | Email | asynchronous | no | 
 
 # Work proccess 
-##  How will the customer understand the product?
+## Customer understanding of the product
+**How will the customer understand the product?**
+
 1. Kickoff meeting and requirements gathering: main feature list
 2. Before development: wireframes, mockups
 3. During design and development: interactive prototypes
@@ -62,7 +64,9 @@ Something is considered ready to be delivered to the customer for review when it
 *End-User Feedback* - conduct usability tests and gather input through surveys.
 
 ## Definition of done for tasks
-TODO: What is the definition of DONE on a task (PP8)
+**What is the definition of DONE on a task?**
+
+The corresponding user story/ requirement has to be closed, meaning that the code for the functionality is completed and reviewed, tests are written and passed and there are no known bugs.
 
 # Task overview
 TODO: List of all tasks you currently foresee need to be delivered in order to complete the project (PP9)
