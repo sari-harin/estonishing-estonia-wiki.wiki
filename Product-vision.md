@@ -8,8 +8,8 @@
 | Why should customers buy this product?                                 | It is a website that enables users to explore Estonia in an individual and suitable way.         |
 | What problem it will solve or what opportunity is it meant to exploit? | It will adress the lack of comprehensive and user-friendly online resources that include local perspectives for potential tourists interested in Estonia.         |
 | Who are the target customers and users ?                               | - Dreamers: people who are thinking about travelling to Estonia
-- Virtual travellers: people who want to get information about the country and its culture without being there physically
-- Tourists + locals: people who are in the country and want to explore different places         |
+  - Virtual travellers: people who want to get information about the country and its culture without being there physically
+  - Tourists + locals: people who are in the country and want to explore different places         |
 | Who are the stakeholders?                                              | Customer, Development team, End user, Writer, Content moderator         |
 
 # Summary
