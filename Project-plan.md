@@ -21,7 +21,7 @@
 | Email | asynchronous | no | 
 
 #  How will the customer understand the product?
-1. Kickoff meeting and requirements gathering: sitemap outline, main feature list
+1. Kickoff meeting and requirements gathering: main feature list
 2. Before development: wireframes, mockups
 3. During design and development: interactive prototypes
 4. In the end: final demonstration
