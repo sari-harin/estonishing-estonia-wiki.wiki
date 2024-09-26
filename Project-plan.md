@@ -42,7 +42,17 @@ We will send them the finalized list of functional and non-functional requiremen
 6. Validation: The customers validate the final product through feedback.
 
 ## Definition of done for deliverables
-TODO: When do you consider something ready to be delivered to the customer for review (PP6)
+**When do you consider something ready to be delivered to the customer for review?**
+
+Something is considered ready to be delivered to the customer for review when it...
+
+... meets the customer’s outlined requirements and objectives.
+
+... has been thoroughly tested, reviewed, or verified to ensure quality, functionality, and performance.
+
+... has passed internal reviews.
+
+... is prepared to be presented in a format that is easy for the customer to review and understand, with key details and features highlighted.
 
 ## Feedback gathering 
 TODO: How do you gather feedback from the customer and/or end users (PP7)
