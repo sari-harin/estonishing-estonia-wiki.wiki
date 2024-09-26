@@ -1,7 +1,7 @@
 # Roles and tasks
 - Anna Borosh (@anna.borosh): Project Manager, Requirements Engineer, Designer, Tester
 - Harin Lee (@harin.lee): Lead Programmer, Requirements Engineer, Tester
-- Theo Guilbert-Hattermann (@theo.henri.guilbert-hattermann): 
+- Theo Guilbert-Hattermann (@theo.henri.guilbert-hattermann): Lead Architect, Lead Tester, Programmer  
 - Hanna Junk (@hanna.junk): Lead Requirements Engineer, Programmer, Designer, Tester
 
 # Communication means
