@@ -20,25 +20,26 @@
 | google meet | tba | no |
 | Email | asynchronous | no | 
 
-#  How will the customer understand the product?
+# Work process
+##  How will the customer understand the product?
 1. Kickoff meeting and requirements gathering: main feature list
 2. Before development: wireframes, mockups
 3. During design and development: interactive prototypes
 4. In the end: final demonstration
 
-# Customer acceptance of proposed solution
+## Customer acceptance of proposed solution
 TODO: How do you determine that the customer is accepting your solution proposal (PP4)
 
-# Internal solution building
+## Internal solution building
 TODO: How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc.) (PP5)
 
-# Definition of done for deliverables
+## Definition of done for deliverables
 TODO: When do you consider something ready to be delivered to the customer for review (PP6)
 
-# Feedback gathering 
+## Feedback gathering 
 TODO: How do you gather feedback from the customer and/or end users (PP7)
 
-# Definition of done for tasks
+## Definition of done for tasks
 TODO: What is the definition of DONE on a task (PP8)
 
 # Task overview
