@@ -231,3 +231,21 @@ NB: The arrows on the left indicate the direction of interaction: -\> Actor's Ac
 </tr>
 </table>
 
+| Use Case UC-1.1:| Filtering and Search for Activities - Search Request|
+| --------------- | --------------------------|
+|Related Requirements:    | I want to send a search request so that I receive a list of suitable activities.                   |
+|Initiating Actor:        | User                  |
+|Actor's Goal:            | The user finds a list of activities that match the search criteria.                  |
+|Participating Actors:    | None                  |
+|Preconditions:           | The search input field is visible to the user.                  |
+|Postconditions:          | The user receives a list of activities that match their search request. The system provides a response based on the user's search query.                  |
+|Flow of Events for Main Success Scenario:    |
+|->|1. The user enters a search query in the search input field.                                       |
+|<-|2. The system processes the search request and queries the activity database.                                       |
+|<-|3. The system returns a list of suitable activities that match the search criteria, displaying them to the user.                                       |
+|Flow of Events for Extensions (Alternate Scenarios):|         |
+|->|1.a The user submits the search request without entering any keywords.                                      |
+|->|1.b The user enters a search query, but no activities match the search criteria.                                      |
+|<-|2.a The system prompts the user to enter a valid search query.                                      |
+|->|3.a The system displays a message: "No results found" and suggests alternative actions (e.g., adjusting the search query).                                      |
+|NB: The arrows on the left indicate the direction of interaction: -> Actor's Action; <- System's reaction|
