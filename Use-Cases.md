@@ -245,7 +245,7 @@ NB: The arrows on the left indicate the direction of interaction: -\> Actor's Ac
 |<-|3. The system returns a list of suitable activities that match the search criteria, displaying them to the user.                                       |
 |Flow of Events for Extensions (Alternate Scenarios):|         |
 |->|1.a The user submits the search request without entering any keywords.                                      |
-|->|1.b The user enters a search query, but no activities match the search criteria.                                      |
-|<-|2.a The system prompts the user to enter a valid search query.                                      |
-|->|3.a The system displays a message: "No results found" and suggests alternative actions (e.g., adjusting the search query).                                      |
+|->|2.a The user enters a search query, but no activities match the search criteria.                                      |
+|<-|1.b The system prompts the user to enter a valid search query.                                      |
+|<-|2.b The system displays a message: "No results found" and suggests alternative actions (e.g., adjusting the search query).                                      |
 |NB: The arrows on the left indicate the direction of interaction: -> Actor's Action; <- System's reaction|
