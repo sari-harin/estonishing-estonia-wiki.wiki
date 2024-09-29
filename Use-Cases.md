@@ -454,6 +454,8 @@ NB: The arrows on the left indicate the direction of interaction: -\> Actor's Ac
 </tr>
 </table>
 
+![프레젠테이션1](uploads/f86a6f9d247079713477b1c004e49aff/프레젠테이션1.png)
+
 | Use Case UC-1.1:| Filtering and Search for Activities - Search Request|
 | --------------- | --------------------------|
 |Related Requirements:    | I want to send a search request so that I receive a list of suitable activities.                  |
