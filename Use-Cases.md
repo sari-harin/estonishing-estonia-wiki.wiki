@@ -9,7 +9,10 @@ UC3.1 Diagram: Sign Up
 </tr>
 <tr>
 <td>Related Requirements:</td>
-<td>#US13, #US14</td>
+<td>
+
+#6 
+</td>
 </tr>
 <tr>
 <td>Initiating Actor:</td>
