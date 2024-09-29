@@ -456,9 +456,9 @@ NB: The arrows on the left indicate the direction of interaction: -\> Actor's Ac
 
 ![프레젠테이션1](uploads/f86a6f9d247079713477b1c004e49aff/프레젠테이션1.png)
 
-| Use Case UC-1.1:| Filtering and Search for Activities - Search Request|
+| Use Case UC-1.1:| Filtering and Search for Activities - Send Search Request|
 | --------------- | --------------------------|
-|Related Requirements:    | I want to send a search request so that I receive a list of suitable activities.                  |
+|Related Requirements:    | #5                   |
 |Initiating Actor:        | User                  |
 |Actor's Goal:            | The user finds a list of activities that match with the search request.                  |
 |Participating Actors:    | None.                  |
