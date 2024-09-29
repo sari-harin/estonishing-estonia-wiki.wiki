@@ -454,3 +454,23 @@ NB: The arrows on the left indicate the direction of interaction: -\> Actor's Ac
 </tr>
 </table>
 
+| Use Case UC-1.1:| Filtering and Search for Activities - Search Request|
+| --------------- | --------------------------|
+|Related Requirements:    | I want to send a search request so that I receive a list of suitable activities.                  |
+|Initiating Actor:        | User                  |
+|Actor's Goal:            | The user finds a list of activities that match with the search request.                  |
+|Participating Actors:    | None                  |
+|Preconditions:           | The input field for search request is available for the user.                  |
+|Postconditions:          | The user receives a list of activities that match with their search request. The server provides a response based on the search request.                 |
+|Flow of Events for Main Success Scenario:    |
+|->|1. The user sends a search request in the input field(search box).                                       |
+|<-|2. The system returns a list of activities that match with the user's search request                                       |
+|->|3.                                        |
+|Flow of Events for Extensions (Alternate Scenarios):|         |
+|->|1.a. The user sends an empty search request                                      |
+|->|1.b. The system informs that the user can't send request with empty input                                      |
+|<-|2.a. The user sends an invalid search request(wrong language, random number etc.)                                      |
+|->|2.b. The system informs the user to send a valid search request                                       |
+|<-|3.a. The user sends a search request but there are no activities that match with search request.                                      |
+|->|3.b. The system returns and displays the "No results found" message and suggests other activities that is similar to the search request.                                       |
+|NB: The arrows on the left indicate the direction of interaction: -> Actor's Action; <- System's reaction|
