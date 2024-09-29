@@ -5,7 +5,7 @@
 </tr>
 <tr>
 <td>Related Requirements:</td>
-<td>#US13</td>
+<td>#US13, #US14</td>
 </tr>
 <tr>
 <td>Initiating Actor:</td>
@@ -83,13 +83,13 @@ The user must have:
 </td>
 <td>
 
-4. a. The website sends a registration link to the given email address. 
+4. a. The website sends a registration link to the given email address.
 </td>
 </tr>
 <tr>
 <td>
 
-\-\> 
+\-\>
 </td>
 <td>
 
@@ -195,30 +195,246 @@ The user must have:
 <tr>
 <td>
 
-\-\>
+\<-
 </td>
-<td>1.a</td>
-</tr>
-<tr>
 <td>
 
-\-\>
+2. a. The user is not redirected to the registration page.
+
+   An error occured, and the redirection leads to a blank page.
 </td>
-<td>1.b</td>
 </tr>
 <tr>
 <td>
 
 \<-
 </td>
-<td>2.a</td>
+<td>
+
+2. b. The "Facebook" button is not visible.
+
+   The user cannot sign in using its Facebook account.
+</td>
+</tr>
+<tr>
+<td>
+
+\<-
+</td>
+<td>
+
+2. c. The "Google" button is not visible.
+
+   The user cannot sign in using its Google account.
+</td>
+</tr>
+<tr>
+<td>
+
+\<-
+</td>
+<td>
+
+2. d. The email field is not visible.
+
+   The user cannot sign in using its mail.
+</td>
+</tr>
+<tr>
+<td>
+
+\<-
+</td>
+<td>
+
+3. aa. The "Send a link for registration" button is not visible.
+
+   The user cannot sign in using its mail.
+</td>
 </tr>
 <tr>
 <td>
 
 \-\>
 </td>
-<td>3.a</td>
+<td>
+
+3. ab. When the user clicks on the "Send a link for registration" button, nothing happens.
+
+   The user cannot sign in using its mail.
+</td>
+</tr>
+<tr>
+<td>
+
+\<-
+</td>
+<td>
+
+4. aa. The website does not send a registration link to the given email address, nothing happens.
+
+   The user cannot sign in using its mail.
+
+   He must try to send again the registration link.
+</td>
+</tr>
+<tr>
+<td>
+
+\-\>
+</td>
+<td>
+
+5. aa. The user cannot click on the given link.
+
+   The user cannot sign in using its mail.
+
+   He must try to send again the registration link.
+</td>
+</tr>
+<tr>
+<td>
+
+\<-
+</td>
+<td>
+
+6. aa. The link does not redirect the user to the website, so he cannot confirm the registration.
+
+   He must try to send again the registration link.
+</td>
+</tr>
+<tr>
+<td>
+
+\<-
+</td>
+<td>
+
+6. ab. The link redirects the user to the website, but the registration failed.
+
+   He must try to send again the registration link and start again the procedure.
+</td>
+</tr>
+<tr>
+<td>
+
+\-\>
+</td>
+<td>
+
+3. ba. The user cannot click on the "Facebook" button.
+
+   The user cannot sign in using its Facebook account.
+</td>
+</tr>
+<tr>
+<td>
+
+\<-
+</td>
+<td>
+
+3. bb. The "Facebook" button is not visible.
+
+   The user cannot sign in using its Facebook account.
+</td>
+</tr>
+<tr>
+<td>
+
+\<-
+</td>
+<td>
+
+4. ba. The website does not redirect the user to the Facebook sign up form.
+
+   The user cannot sign in using its Facebook account.
+</td>
+</tr>
+<tr>
+<td>
+
+\-\>
+</td>
+<td>
+
+5. ba. The user is not able to log in to its Facebook account.
+
+   He must create an account using an alternative method (mail or Google).
+</td>
+</tr>
+<tr>
+<td>
+
+\<-
+</td>
+<td>
+
+6. ba. The user is not redirected to the website, so he cannot confirm the registration.
+
+   He must try again the procedure.
+</td>
+</tr>
+<tr>
+<td>
+
+\-\>
+</td>
+<td>
+
+3. ca. The user cannot click on the "Google" button.
+
+   The user cannot sign in using its Google account.
+</td>
+</tr>
+<tr>
+<td>
+
+\<-
+</td>
+<td>
+
+3. cb. The "Google" button is not visible.
+
+   The user cannot sign in using its Google account.
+</td>
+</tr>
+<tr>
+<td>
+
+\<-
+</td>
+<td>
+
+4. ca. The website does not redirect the user to the Google sign up form.
+
+   The user cannot sign in using its Google account.
+</td>
+</tr>
+<tr>
+<td>
+
+\-\>
+</td>
+<td>
+
+5. ca. The user is not able to log in to its Google account.
+
+   He must create an account using an alternative method (mail or Facebook).
+</td>
+</tr>
+<tr>
+<td>
+
+\<-
+</td>
+<td>
+
+6. ca. The user is not redirected to the website, so he cannot confirm the registration.
+
+   He must try again the procedure.
+</td>
 </tr>
 <tr>
 <td>
@@ -231,21 +447,3 @@ NB: The arrows on the left indicate the direction of interaction: -\> Actor's Ac
 </tr>
 </table>
 
-| Use Case UC-1.1:| Filtering and Search for Activities - Search Request|
-| --------------- | --------------------------|
-|Related Requirements:    | I want to send a search request so that I receive a list of suitable activities. |
-|Initiating Actor:        | User                  |
-|Actor's Goal:            | The user finds a list of activities that match the search criteria.                  |
-|Participating Actors:    | None                  |
-|Preconditions:           | The search input field is visible to the user.                  |
-|Postconditions:          | The user receives a list of activities that match their search request. The system provides a response based on the user's search query.                  |
-|Flow of Events for Main Success Scenario:    |
-|->|1. The user enters a search query in the search input field.                                       |
-|<-|2. The system processes the search request and queries the activity database.                                       |
-|<-|3. The system returns a list of suitable activities that match the search criteria, displaying them to the user.                                       |
-|Flow of Events for Extensions (Alternate Scenarios):|         |
-|->|1.a The user submits the search request without entering any keywords.                                      |
-|->|2.a The user enters a search query, but no activities match the search criteria.                                      |
-|<-|1.b The system prompts the user to enter a valid search query.                                      |
-|<-|2.b The system displays a message: "No results found" and suggests alternative actions (e.g., adjusting the search query).                                      |
-|NB: The arrows on the left indicate the direction of interaction: -> Actor's Action; <- System's reaction|
