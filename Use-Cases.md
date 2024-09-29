@@ -1,4 +1,4 @@
-[UC3-1.vsdx](uploads/9a4c965df8f2c6a5ef2d91399bec55cb/UC3-1.vsdx)
+![UC3-1 diagram](uploads/fb7fc5c91e50e8df630e015ea437dcd6/UC3-1.png){width=455 height=207}
 
 <table>
 <tr>
