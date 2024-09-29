@@ -1,6 +1,6 @@
-![UC3-1 diagram](uploads/fb7fc5c91e50e8df630e015ea437dcd6/UC3-1.png){width=455 height=207}
+![UC3-1 diagram](uploads/fb7fc5c91e50e8df630e015ea437dcd6/UC3-1.png){width="455" height="207"}
 
-                                _UC3.1 Diagram: Sign Up_
+                             UC3.1 Diagram: Use Case
 
 <table>
 <tr>
