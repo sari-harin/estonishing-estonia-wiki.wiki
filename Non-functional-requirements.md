@@ -36,5 +36,6 @@
 
 * Languages: Python, Java, C#/C++, SQL
 * Database: mySQL
+* Testing Environment: SquashTM
 
 IDE: Visual Studio Code
