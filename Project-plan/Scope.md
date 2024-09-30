@@ -31,7 +31,7 @@
 - Collaboration infrastructure
 - Use case diagram
 
-## Iteration II: Complete use case specification, Implementation of Core Features (3 weeks, hours)
+## Iteration II: Complete use case specification, Implementation of Core Features (3 weeks, 60 hours)
 **Goal**:  The main goals of this iteration are (i) to implement the core functionalities for user account creation and activity search, and (ii)to complete the use case specifications.
 
 ### User Stories / Use Cases to Implement:
@@ -43,19 +43,18 @@
 ### Tasks:
 1. Filtering and Search for Activities:
      * Task 1.1: Backend Development for Search Feature
-     * Task 1.2: Frontend Development for Search Form
+     * Task 1.2: Frontend Development for Search Form. #10 
 2. Account Creation:
-     * Task 2.1: Backend Development for Sign-Up Feature
-     * Task 2.2: Frontend Development for Sign-Up Form
+     * Task 2.1: Backend Development for Sign-Up Feature. #11 
+     * Task 2.2: Frontend Development for Sign-Up Form. #12 
 3. Wireframe and Mockup Creation:
-     * Task 3.1: Wireframe Design
-     * Task 3.2: Mockup Creation
+     * Task 3.1: Wireframe Design. #13 
+     * Task 3.2: Mockup Creation. #14 
 4. Continuous Integration (CI) Setup:
-     * Task 4.1: Set Up Version Control System (VCS) Integration
-     * Task 4.2: Automate Build and Test Processes
+     * Task 4.1: Automate Build and Test Processes #18 
 5. Privacy and Security Setup:
      * Task 5.1: Privacy Policy and Cookie Consent
-6. Use Case Specifications
+6. Use Case Specifications. #15 
 
 ### Deliverables:
 * Functional **Activity Search** module(UI+Backend).
