@@ -32,7 +32,15 @@
 - Use case diagram
 
 ## Iteration II
-**Goal**:
+**Goal**:  The main goals of this iteration are to implement the core functionalities for user account management, activity search, and viewing activities while also setting up foundational CI processes and creating initial wireframes and prototypes.
+
+**User Stories / Use Cases to Implement:**
+1. User Account Management:
+     1. As a registered user, I want to log in to the system so that I manage my bookmarked activities.
+     2. As a registered user, I want to log out of my account so that I can ensure my personal information and preferences remain secure.
+     3. As a registered user, I want to update my profile information so that it stays up to date.
+     4. As a registered user, I want to reset my password in case I forget it so that I can regain access to my account.
+     5. As a registered user, I want to delete my account, so that my data is not stored in the system anymore.
 
 **Activities**:
 
