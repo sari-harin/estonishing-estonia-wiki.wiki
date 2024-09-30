@@ -1,8 +1,8 @@
 # Iterations
-## Iteration I: Requirements Engineering, 3 weeks, 60 hours
+## Iteration I: Requirements Engineering (3 weeks, 60 hours)
 **Goal**: The goal of this iteration is gathering and refining all the necessary functional and non-functional requirements for the Estonishing Estonia website.
 
-**Activities**:
+### Activities:
 - Requirements Elicitation:
     - Create personas and scenarios. #1
     - First customer meeting
@@ -22,7 +22,7 @@
     - Setup GitLab repository
     - Create basic project structure. #8
 
-**Deliverables**:
+### Deliverables:
 - Product vision 
 - Functional requirements (High Level)
 - Use cases
@@ -31,31 +31,105 @@
 - Collaboration infrastructure
 - Use case diagram
 
-## Iteration II
-**Goal**:  The main goals of this iteration are to implement the core functionalities for user account management, activity search, and viewing activities while also setting up foundational CI processes and creating initial wireframes and prototypes.
+## Iteration II: Complete use case specification, Implementation of Core Features (3 weeks, hours)
+**Goal**:  The main goals of this iteration are (i) to implement the core functionalities for user account creation and activity search, and (ii)to complete the use case specifications.
 
-**User Stories / Use Cases to Implement:**
-1. User Account Management:
-     1. As a registered user, I want to log in to the system so that I manage my bookmarked activities.
-     2. As a registered user, I want to log out of my account so that I can ensure my personal information and preferences remain secure.
-     3. As a registered user, I want to update my profile information so that it stays up to date.
-     4. As a registered user, I want to reset my password in case I forget it so that I can regain access to my account.
-     5. As a registered user, I want to delete my account, so that my data is not stored in the system anymore.
+### User Stories / Use Cases to Implement:
+1. Filtering and Search for Activities
+     1. As a user, I want to send a search request so that I receive a list of suitable activities.
+2. Account Creation
+     1. As a user, I want to be able to sign up to the system via Google, Facebook or email so that I can make my own profile on the website.
 
-**Activities**:
+### Tasks:
+1. Filtering and Search for Activities:
+     * Task 1.1: Backend Development for Search Feature
+     * Task 1.2: Frontend Development for Search Form
+2. Account Creation:
+     * Task 2.1: Backend Development for Sign-Up Feature
+     * Task 2.2: Frontend Development for Sign-Up Form
+3. Wireframe and Mockup Creation:
+     * Task 3.1: Wireframe Design
+     * Task 3.2: Mockup Creation
+4. Continuous Integration (CI) Setup:
+     * Task 4.1: Set Up Version Control System (VCS) Integration
+     * Task 4.2: Automate Build and Test Processes
+5. Privacy and Security Setup:
+     * Task 5.1: Privacy Policy and Cookie Consent
+6. Use Case Specifications
 
-**Deliverables**:
+### Deliverables:
+* Functional **Activity Search** module(UI+Backend).
+* Functional **Account Creation** module(UI+Backend).
+* Wireframes and Mockups for core pages.
+* CI Pipeline Setup for automated builds and testing.
+* Privacy Policy and Cookie Banner.
+* Updated Wiki Documentation including use cases, wireframes, and unit test reports.
+* Release Notes documenting supported features and any known issues.
+* Use Case Specifications
 
-## Iteration III
-**Goal**:
+## Iteration III: Implementation of most of the functionality (3 weeks)
+**Goal**: The main goal of this iteration is to implement most of the core functionality, ensuring that essential features are working end-to-end.
 
-**Activities**:
+### User Stories to Implement:
+1. Viewing Activities:
+      * As a user, I want to access a short description of a recommended activity.
+      * As a user, I want to access up-to-date information about opening hours.
+      * As a user, I want to see the location of an activity on Google Maps.
+2. User Account Management:
+      * As a registered user, I want to log in, log out, update profile information, reset my password, and delete my account.
+3. Bookmarks Management:
+      * As a registered user, I want to mark favorite activities, save them to different planned trips, and view all bookmarks.
 
-**Deliverables**:
 
-## Iteration IV
-**Goal**:
+### Tasks
 
-**Activities**:
+* Backend and frontend development for activity viewing and user account management.
+* Implement bookmark management for saving and organizing activities.
+* Create additional use cases for bookmarks and viewing activities.
+* Conduct testing and validation for completed features.
 
-**Deliverables**:
+### Deliverables:
+* Functional modules for viewing activities and account management.
+* Bookmark management system.
+* Testing reports and release notes for implemented features.
+
+## Iteration IV: : Final Features and Cleanup (3 weeks)
+**Goal**: The goals of this iteration are to inalize all functionalities, to implement remaining features, to conduct thorough testing, and to 
+clean up.
+
+### User Stories / Use Cases to Implement:
+1. Recommendation Engine (Basic Version)
+   - As a user, I want to specify qualifiers to receive personalized recommendations.
+   
+2. Planning and Building Trips
+   - As a registered user, I want to plan and view trips, as well as add activities.
+
+3. Ratings
+   - As a registered user, I want to rate an activity and mark stories that I like.
+
+4. User Experience Enhancements
+   - Implement **language choice** between English, Estonian, and Finnish.
+   - View **most popular activities** on the homepage.
+
+5. Additional Features
+   - Access to **podcasts**, **FAQ**, and **tram adventures**.
+
+### Tasks:
+1. Recommendation Engine:
+   - Task 1.1: Backend Development for Basic Recommendations
+   - Task 1.2: Frontend Development for Recommendations
+
+2. Planning and Building Trips:
+   - Task 2.1: Backend for Trip Planning
+   - Task 2.2: Frontend for Trip Planner
+
+3. Ratings System:
+   - Task 3.1: Backend and Frontend Development for Ratings
+
+4. User Experience Enhancements:
+   - Task 4.1: Language support and homepage activities.
+
+### Deliverables:
+- Fully functional system with core, should-have, and additional features.
+- Testing reports, release notes, and updated documentation.
+- Final presentation and handover of the product to the customer.
