@@ -22,3 +22,7 @@
 | \<- | 2.b. The system informs the user to send a valid search request. |
 | \<- | 2.c. The system returns and displays the "No results found" message and suggests other activities that is similar to the search request. |
 
+
+## UC-1.2: Search for All Available Activities
+
+## UC1-3: Changing Filters
