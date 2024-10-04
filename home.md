@@ -1,4 +1,3 @@
-```markdown
 ## Estonishing Estonia 
 
 ### Description of the project
@@ -16,4 +15,3 @@ We would value and welcome any input from the students developing these online r
 
 - Start of the project: **September 16, 2024**
 - End of the project (Final Demo day): **December 18, 2024**
-```
