@@ -1,7 +1,8 @@
 ---
 title: Estonishing Estonia
 ---
-## Estonishing Estonia 
+
+## About Estonishing Estonia Project
 
 ### Description of the project
 This project addresses the lack of comprehensive and **user-friendly** online resources for potential tourists interested in visiting Estonia. Our website will serve as an **all-in-one platform** for travelers to plan their Estonian adventures, learn about the culture, and discover hidden gems across the country. By focusing on grassroots storytelling and insider knowledge, we aim to create cultural value and entice dreamers, adventurers, and virtual travelers alike.
