@@ -1,3 +1,6 @@
+---
+title: Estonishing Estonia
+---
 ## Estonishing Estonia 
 
 ### Description of the project
