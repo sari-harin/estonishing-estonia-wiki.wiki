@@ -79,7 +79,7 @@
 | <- | 2. The system prompts the user to confirm their email. |
 | -> | 3. The user confirms the email address. |
 | <- | 4. The system sends a link to the confirmed email address. |
-| -> | 5. The user opens the link. |
+| -> | 5. The user opens the link via their email provider. |
 | <- | 6. The system directs the user to a form with two password fields (new password and repeat password). |
 | -> | 7. The user types in a new password twice. |
 | <- | 8. The system verifies that both passwords coincide. |
