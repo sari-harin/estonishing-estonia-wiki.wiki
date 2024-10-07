@@ -42,9 +42,27 @@
 | -> | 3. The user confirms the intent of logging out. |
 | <- | 4. The system logs the user out and redirects them to the previous page. |
 | Flow of Events for Extensions (Alternate Scenarios): | |
-| -> | 3.a Termination of logout. <br> 3.a.1 The user cancels the logout. <br> 3.a.2 The system redirects the user to the previous page. |
+| -> | 3.a Cancellation of logout. <br> 3.a.1 The user cancels the logout. <br> 3.a.2 The system redirects the user to the previous page. |
 
 ## UC-4.3: Updating Profile Information
+| Use Case UC-4.3: | User Account Management - Updating Profile Information |
+| ---------------- | -------------------------- |
+| Related Requirements: | As a registered user, I want to update my profile information so that it stays up to date. |
+| Related Issues: | #15, #30 |
+| Initiating Actor:  | Registered user |
+| Actor's Goal: | The user changes the first or last name saved in the profile. |
+| Participating Actors: | None |
+| Preconditions: | The user is logged in. |
+| Postconditions: | The users profile information is updated successfully. |
+| Flow of Events for Main Success Scenario: | |
+| -> | 1. The user selects the profile page. |
+| <- | 2. The system displays the profile information. |
+| -> | 3. The user clicks on 'change profile information'. |
+| <- | 4. The system provides a form with editable first and last name. |
+| -> | 5. The user edits either or both the first and last name, then clicks on 'update'. |
+| <- | 6. The system updates the information in the database and displays the updated profile page. |
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| -> | 5.a Cancellation of update <br> 5.a.1 The user cancels updating the profile information. <br> 5.a.2 The system displays the unchanged profile page. |
 
 ## UC-4.4: Reset Password
 
