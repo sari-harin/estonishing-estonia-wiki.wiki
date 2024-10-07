@@ -25,7 +25,7 @@
 ## UC-1.2: Search for All Available Activities
 | Use Case UC-1.2:| Filtering and Search for Activities - Search for All Available Activities|
 | --------------- | --------------------------|
-| Related Requirements:    |  #15, #22 |
+| Related Requirements:    |  #15, #22, #10 |
 | Initiating Actor:        |  User |
 | Actor's Goal:            |  The user finds a list of all available activities. |
 | Participating Actors:    |  None |
