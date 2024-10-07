@@ -4,7 +4,8 @@
 
 | Use Case UC-1.1: | Filtering and Search for Activities - Send Search Request |
 |------------------|-----------------------------------------------------------|
-| Related Requirements: | #5 |
+| Related Requirements: | As a user, I want to send a search request so that I receive a list of suitable activities. | 
+| Related Issues: | #5 |
 | Initiating Actor: | User |
 | Actor's Goal: | The user finds a list of activities that match with the search request. |
 | Participating Actors: | None. |
@@ -25,7 +26,8 @@
 ## UC-1.2: Search for All Available Activities
 | Use Case UC-1.2:| Filtering and Search for Activities - Search for All Available Activities|
 | --------------- | --------------------------|
-| Related Requirements:    |  #15, #22, #10 |
+| Related Requirements: | As a user, I want to search for all available activities so that I do not limit the recommendations. | 
+| Related Issues: | #15, #22, #10 |
 | Initiating Actor:        |  User |
 | Actor's Goal:            |  The user finds a list of all available activities. |
 | Participating Actors:    |  None |
@@ -35,8 +37,26 @@
 | -> |1. The user clicks the search button in the search mask. |
 | <- |2. The system retrieves all activities from the database and displays them in a list on the results page. |
 | Flow of Events for Extensions (Alternate Scenarios): | |
-| <- | 2.A.1 No activities available. <br> 1. The system informs the user that no activities are available. <br> 2. The system prompts the user to check back later. |
-| <- | 2.A.2 Database error: The system fails to retrieve activities. <br> 1. The system informs the user about the database error. <br> 2. The system suggests to try again later. |
-| <- | 2.A.3 The system takes too long to retrieve activites. <br> 1. The system informs the user that the search took too long. <br> 2. The user is prompted to retry the search. |
+| <- | 2.a No activities available. <br> 2.a.1 The system informs the user that no activities are available. <br> 2. The system prompts the user to check back later. |
+| <- | 2.b Database error: The system fails to retrieve activities. <br> 2.b.1 The system informs the user about the database error. <br> 2.b.2 The system suggests to try again later. |
+| <- | 2.c The system takes too long to retrieve activites. <br> 2.c.1 The system informs the user that the search took too long. <br> 2.c.2 The user is prompted to retry the search. |
 
 ## UC-1.3: Changing Filters
+| Use Case UC-1.3: | Filtering and Search for Activities - Changing Filters |
+| ---------------- | -------------------------- |
+| Related Requirements: | As a user, I want to change filters after committing the search request so that I can add or delete filters on the go. |
+| Related Issues: | #15, #23 |
+| Initiating Actor:  | User |
+| Actor's Goal: | The user finds an updated list of filtered activities. |
+| Participating Actors: | None |
+| Preconditions: | The user submitted a search request and is on the results page. |
+| Postconditions: | The results page is updated according to the newly set filters. |
+| Flow of Events for Main Success Scenario: | |
+| -> | 1. |
+| <- | 2. |
+| -> | 3. |
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| -> | 1.a <br> 1.a.1 <br> 2.a.2 |
+| -> | 1.b |
+| <- | 2.a |
+| -> | 3.a |
