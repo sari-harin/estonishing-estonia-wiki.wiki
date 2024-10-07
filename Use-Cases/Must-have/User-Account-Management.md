@@ -42,7 +42,7 @@
 | -> | 3. The user confirms the intent of logging out. |
 | <- | 4. The system logs the user out and redirects them to the previous page. |
 | Flow of Events for Extensions (Alternate Scenarios): | |
-| -> | 3.a Cancellation of logout. <br> 3.a.1 The user cancels the logout. <br> 3.a.2 The system redirects the user to the previous page. |
+| -> <br> -> <br> <- | 3.a Cancellation of logout. <br> 3.a.1 The user cancels the logout. <br> 3.a.2 The system redirects the user to the previous page. |
 
 ## UC-4.3: Updating Profile Information
 | Use Case UC-4.3: | User Account Management - Updating Profile Information |
@@ -62,8 +62,29 @@
 | -> | 5. The user edits either or both the first and last name, then clicks on 'update'. |
 | <- | 6. The system updates the information in the database and displays the updated profile page. |
 | Flow of Events for Extensions (Alternate Scenarios): | |
-| -> | 5.a Cancellation of update <br> 5.a.1 The user cancels updating the profile information. <br> 5.a.2 The system displays the unchanged profile page. |
+| -> <br> -> <br> <- | 5.a Cancellation of update <br> 5.a.1 The user cancels updating the profile information. <br> 5.a.2 The system displays the unchanged profile page. |
 
 ## UC-4.4: Reset Password
+| Use Case UC-4.4: | User Account Management - Reset Password |
+| ---------------- | -------------------------- |
+| Related Requirements: | As a registered user, I want to reset my password in case I forget it so that I can regain access to my account. |
+| Related Issues: | #15, #31 |
+| Initiating Actor: | Registered user |
+| Actor's Goal: | The user chooses a new password. |
+| Participating Actors/ Systems: | User's email provider |
+| Preconditions: | The user is registered and the system has prompted the user to use the "forgot password" option. |
+| Postconditions: | The new password is saved in the database and the user is able to login with the new password. |
+| Flow of Events for Main Success Scenario: | |
+| -> | 1. The user selects the "forgot password" option. |
+| <- | 2. The system prompts the user to confirm their email. |
+| -> | 3. The user confirms the email address. |
+| <- | 4. The system sends a link to the confirmed email address. |
+| -> | 5. The user opens the link. |
+| <- | 6. The system directs the user to a form with two password fields (new password and repeat password). |
+| -> | 7. The user types in a new password twice. |
+| <- | 8. The system verifies that both passwords coincide. |
+| <- | 9. The system redirects the user to the login page. |
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| <- <br> <- <br> <- | 8.a Password not coinciding <br> 8.a.1 The system informs the user that passwords are not coinciding. <br> 1.a.2 The system prompts the user to adjust the passwords. |
 
 ## UC-4.5: Delete Account
