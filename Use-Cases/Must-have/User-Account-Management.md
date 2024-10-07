@@ -85,6 +85,6 @@
 | <- | 8. The system verifies that both passwords coincide. |
 | <- | 9. The system redirects the user to the login page. |
 | Flow of Events for Extensions (Alternate Scenarios): | |
-| <- <br> <- <br> <- | 8.a Password not coinciding <br> 8.a.1 The system informs the user that passwords are not coinciding. <br> 1.a.2 The system prompts the user to adjust the passwords. |
+| <- <br> <- <br> <- | 8.a Password not coinciding <br> 8.a.1 The system informs the user that passwords are not coinciding. <br> 8.a.2 The system prompts the user to adjust the passwords. |
 
 ## UC-4.5: Delete Account
