@@ -27,6 +27,22 @@
 | <- | 4.c Social login failure <br> 4.c.1 The system informs the user that social login failed due to invalid credentials. <br> 4.c.2 The system prompts the user to retry or use another login method. |
 
 ## UC-4.2: Log Out
+| Use Case UC-4.2: | User Account Management - Log Out |
+| ---------------- | -------------------------- |
+| Related Requirements: | As a registered user, I want to log out of my account so that I can ensure my personal information and preferences remain secure. |
+| Related Issues: | #15, #29 |
+| Initiating Actor:  | Registered user|
+| Actor's Goal: | The user logs out of the system. |
+| Participating Actors: | None |
+| Preconditions: | The user is logged in. |
+| Postconditions: | The user is successfully logged out and redirected to the previous page. |
+| Flow of Events for Main Success Scenario: | |
+| -> | 1. The user clicks on the logout button. |
+| <- | 2. The system prompts the user to confirm the intent of logging out. |
+| -> | 3. The user confirms the intent of logging out. |
+| <- | 4. The system logs the user out and redirects them to the previous page. |
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| -> | 3.a Termination of logout. <br> 3.a.1 The user cancels the logout. <br> 3.a.2 The system redirects the user to the previous page. |
 
 ## UC-4.3: Updating Profile Information
 
