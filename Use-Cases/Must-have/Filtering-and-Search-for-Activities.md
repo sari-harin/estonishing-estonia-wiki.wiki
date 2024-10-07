@@ -23,5 +23,20 @@
 | \<- | 2.c. The system returns and displays the "No results found" message and suggests other activities that is similar to the search request. |
 
 ## UC-1.2: Search for All Available Activities
+| Use Case UC-1.2:| Filtering and Search for Activities - Search for All Available Activities|
+| --------------- | --------------------------|
+| Related Requirements:    |  #15, #22 |
+| Initiating Actor:        |  User |
+| Actor's Goal:            |  The user finds a list of all available activities. |
+| Participating Actors:    |  None |
+| Preconditions:           |  The user is on the home page or the results page of the system where they see the search button. |
+| Postconditions:          |  The user is directed to the results page where all available activities are listed. |
+| Flow of Events for Main Success Scenario: | |
+| -> |1. The user clicks the search button in the search mask. |
+| <- |2. The system retrieves all activities from the database and displays them in a list on the results page. |
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| <- | 2.A.1 No activities available. <br> 1. The system informs the user that no activities are available. <br> 2. The system prompts the user to check back later. |
+| <- | 2.A.2 Database error: The system fails to retrieve activities. <br> 1. The system informs the user about the database error. <br> 2. The system suggests to try again later. |
+| <- | 2.A.3 The system takes too long to retrieve activites. <br> 1. The system informs the user that the search took too long. <br> 2. The user is prompted to retry the search. |
 
 ## UC-1.3: Changing Filters
