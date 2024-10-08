@@ -28,5 +28,22 @@
 | -> | 1. The user selects an activity from the list. |
 | <- | 2. The system requests the opening hours for this activity from the Google Places API. |
 | <- | 3. The system receives and displays the up-to-date opening hours. |
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| <- | 3.a No opening hours available. <br> 3.a.1 The system displays "not available" in the opening hours section of the detailed activity view. |
 
 ## UC-2.3: Location
+| Use Case UC-2.3: | Viewing Activities - Location |
+| ---------------- | -------------------------- |
+| Related Requirements: | As a user, I want to see the location of an activity on Google Maps so that I can plan my trip. |
+| Related Issues: | #15, #26 |
+| Initiating Actor:  | User |
+| Actor's Goal: | The user is able to see the location of an activity. |
+| Participating Actors/ Systems: | Google Maps Embed API |
+| Preconditions: | The user is on the results page and there is at least one activity in the list. |
+| Postconditions: | The user is on the detailed view of a selected activity and the location of the activity is displayed. |
+| Flow of Events for Main Success Scenario: | |
+| -> | 1. The user selects an activity from the list. |
+| <- | 2. The system requests the location for this activity from the Google Maps Embed API. |
+| <- | 3. The system receives and displays the location. |
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| <- | 3.a No location available. <br> 3.a.1 The system displays "not available" in the location section of the detailed activity view. |
