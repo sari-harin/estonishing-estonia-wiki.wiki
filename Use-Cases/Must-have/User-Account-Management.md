@@ -88,3 +88,22 @@
 | <- <br> <- <br> <- | 8.a Password not coinciding <br> 8.a.1 The system informs the user that passwords are not coinciding. <br> 8.a.2 The system prompts the user to adjust the passwords. |
 
 ## UC-4.5: Delete Account
+| Use Case UC-4.5: | User Account Management - Delete Account |
+| ---------------- | -------------------------- |
+| Related Requirements: | As a registered user, I want to delete my account, so that my data is not stored in the system anymore. |
+| Related Issues: | #15, #32 |
+| Initiating Actor:  | Registered user |
+| Actor's Goal: | The user is able to delete their account. |
+| Participating Actors: | None |
+| Preconditions: | The user is registered and logged in. |
+| Postconditions: | The user is logged out and their account is deleted from the database. The user is redirected to the home page. |
+| Flow of Events for Main Success Scenario: | |
+| -> | 1. The user navigates to the profile page. |
+| <- | 2. The system displays the profile information and a "delete account" button. |
+| -> | 3. The user clicks on "delete account". |
+| <- | 4. The system asks for confirmation of the user's intent. |
+| -> | 5. The user confirms their intent to delete the account. |
+| <- | 6. The system logs out the user and deletes their account from the database. | 
+| <- | 7. The system redirects the user to the home page. |
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| -> <br> -> <br> <- | 5.a Process termination by user <br> 5.a.1 The user cancels the deletion process. <br> 5.a.2 The system redirects the user to the profile page. |
