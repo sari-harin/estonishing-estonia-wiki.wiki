@@ -15,3 +15,19 @@
 | <- | 4. The system redirects the user to the previous page. |
 
 ## UC-5.2: Cookies
+| Use Case UC-5.2: | Privacy/ Security - Cookies |
+| ---------------- | -------------------------- |
+| Related Requirements: | As a user, I want to be able to accept/ decline cookies so that I keep control of it. |
+| Related Issues: | #15, #34 |
+| Initiating Actor: | User |
+| Actor's Goal: | The user is able to manage cookies when accessing the website. |
+| Participating Actors: | None |
+| Preconditions: | None. |
+| Postconditions: | The user either declined or accepted cookies, which is reflected in the user data collected by the system. |
+| Flow of Events for Main Success Scenario: | |
+| -> | 1. The user accesses the website. |
+| <- | 2. The system prompts the user to accept the cookie policy. |
+| -> | 3. The user accepts the cookie policy. |
+| <- | 4. The system saves the user's preference and redirects the user to the home page. |
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| -> <br> <- | 3.a The user declines the cookies. <br> 3.a.1 The system saves the user's preference and redirects them to the home page. |
