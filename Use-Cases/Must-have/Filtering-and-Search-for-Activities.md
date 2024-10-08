@@ -39,7 +39,7 @@
 | Flow of Events for Extensions (Alternate Scenarios): | |
 | <- | 2.a No activities available. <br> 2.a.1 The system informs the user that no activities are available. <br> 2. The system prompts the user to check back later. |
 | <- | 2.b Database error: The system fails to retrieve activities. <br> 2.b.1 The system informs the user about the database error. <br> 2.b.2 The system suggests to try again later. |
-| <- | 2.c The system takes too long to retrieve activites. <br> 2.c.1 The system informs the user that the search took too long. <br> 2.c.2 The user is prompted to retry the search. |
+| <- | 2.c The system takes too long to retrieve activites. <br> 2.c.1 The system informs the user that the search took too long. <br> 2.c.2 The system prompts the user to retry the search. |
 
 ## UC-1.3: Changing Filters
 | Use Case UC-1.3: | Filtering and Search for Activities - Changing Filters |
@@ -52,11 +52,9 @@
 | Preconditions: | The user submitted a search request and is on the results page. |
 | Postconditions: | The results page is updated according to the newly set filters. |
 | Flow of Events for Main Success Scenario: | |
-| -> | 1. |
-| <- | 2. |
-| -> | 3. |
+| -> | 1. The user deletes or adds at least one of the following qualifiers: Interests, season, duration, location, places to eat, social aspects and sends the updated search request. |
+| <- | 2. The system displays activities accordingly. |
 | Flow of Events for Extensions (Alternate Scenarios): | |
-| -> | 1.a <br> 1.a.1 <br> 2.a.2 |
-| -> | 1.b |
-| <- | 2.a |
-| -> | 3.a |
+| -> <br> <- | 1.a User clears all filters <br> 1.a.1  The system displays a list of all available activities without any filters applied, effectively resetting the search. |
+| <- <br> <- <br> <- | 2.a No activity matches filters. <br> 2.a.1 The system informs the user that there is no suitable activity available. <br> 2.a.2 The system prompts the user to change filters again. |
+
