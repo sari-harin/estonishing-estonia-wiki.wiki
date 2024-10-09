@@ -7,11 +7,12 @@ title: Functional requirements - High level
 
 
 
+
 **Must have**
 ---
 1. Filtering and Search for Activities
     1. As a user, I want to send a search request with qualifiers so that I receive a list of suitable activities.
-        - [](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Use%20Cases/Must%20have/Account%20Creation#uc-31-sign-up)
+        - 
         - [link to Issue Tracker, e.g. #5]
         - Status: backlog
     2. As a user, I want to search for all available activities so that I can view all the available activities at the moment..
@@ -24,6 +25,7 @@ title: Functional requirements - High level
 
 3. Account Creation
     1. As a user, I want to be able to sign up to the system via Google, Facebook or email so that I can make my own profile on the website.
+    - [UC3.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Use%20Cases/Must%20have/Account%20Creation#uc-31-sign-up)
     
 4. User Account Management
     1. As a registered user, I want to log in to the system so that I manage my bookmarked activities.
