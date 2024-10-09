@@ -6,11 +6,12 @@ title: Functional requirements - High level
 
 
 
+
 **Must have**
 ---
 1. Filtering and Search for Activities
     1. As a user, I want to send a search request with qualifiers so that I receive a list of suitable activities.
-        - [link to Use Case, e.g. UC4]
+        - [](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Use%20Cases/Must%20have/Account%20Creation#uc-31-sign-up)
         - [link to Issue Tracker, e.g. #5]
         - Status: backlog
     2. As a user, I want to search for all available activities so that I can view all the available activities at the moment..
