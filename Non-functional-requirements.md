@@ -1,9 +1,8 @@
 ## **Must have**
 
 1. Performance
-   1. (As a user, I want the website in less than 2 seconds, so I can access it without delay.)
-   2. (each page requires less than 3MB of download)
-   3. As an admin, I want the website to handle up to 1,000 simulatenous users without violating NFR1.1., so that everyone can use it efficiently.
+   1. As a user, I want the website to load in less than 2 seconds, so I can access it without delay.
+   2. As an admin, I want the website to handle up to 1,000 simulatenous users without violating NFR1.1, so that everyone can use it efficiently.
 2. Security
    1. As a user, I want my personal details and passwords to be stored securely so that no unauthorized person can access my personal details and passwords.   
    2. As an admin, I want the website to comply with GDPR, so we can ensure legal compliance and protect user privacy.
