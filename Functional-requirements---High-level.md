@@ -5,19 +5,20 @@ title: Functional requirements - High level
 
 
 
+
 **Must have**
 ---
 1. Filtering and Search for Activities
-    1. As a user, I want to send a search request so that I receive a list of suitable activities.
+    1. As a user, I want to send a search request with qualifiers so that I receive a list of suitable activities.
         - [link to Use Case, e.g. UC4]
         - [link to Issue Tracker, e.g. #5]
         - Status: backlog
-    2. As a user, I want to search for all available activities so that I do not limit the recommendations.
-    3. As a user, I want to change filters after committing the search request so that I can add or delete filters on the go.
+    2. As a user, I want to search for all available activities so that I can view all the available activities at the moment..
+    3. I want to add/delete/update filters on a search result, so that I can refine the results.
     
 2. Viewing Activities
     1. As a user, I want to access a short description of a recommended activity so that I can retrieve more information about it.
-    2. As a user, I want to access up-to-date information about opening hours so that I can plan my trip accordingly.
+    2. As a user, I want to access the opening hours of an activity so that I can plan my trip accordingly.
     3. As a user, I want to see the location of an activity on Google Maps so that I can plan my trip.
 
 3. Account Creation
@@ -32,14 +33,15 @@ title: Functional requirements - High level
     6. As a registered user, I want to update my password, so that I can change my old password by a new one.
     
 5. Privacy/ Security
-    1. As a registered user, I want to view the website's privacy policy and terms of service so that I understand how my data is being used.
+    1. As a user, I want to view the website's privacy policy and terms of service so that I understand how my data is being used.
     2. As a user, I want to be able to accept/ decline cookies so that I keep control of it.
 
 **Should-have**
 ---
-6. Recommendation Engine (Basic Version)
-    1. As a user, I want to specify qualifiers (season, duration, transportation preference, interests, areas and potential limitations, and budget) so that the recommendations suit my interests.
-    2. As a registered user, I want to mark which activities I have done afterwards so that I can get recommendations based on my previous behavior.
+6. Recommendation Engine for Stories (Basic Version)
+    1. As a user, I want to see stories based on my activity search behaviour so that the recommended stories suit my interests.
+    2. As a registered user, I want to mark which activities I have done afterwards so that I can get recommended stories based on my previous behavior.
+    3. As a user, I want to see recommended stories on the home page so that I can quickly discover relevant content that matches my interests.
  
 7. Bookmarks Management
     1. As a registered user, I want to mark my favorite activities from the list with a bookmark, so that I don’t loose track of them.
@@ -49,7 +51,7 @@ title: Functional requirements - High level
     5. As a registered user, I want to save my bookmarks in different planned trips so that I can group them for different purposes.
     
 8. Planning and Building Trips
-    1. As a registered user, I want to save several planned trips in “My trips” so that I can choose later the one that suits me best.
+    1. As a registered user, I want to save several planned trips so that I can choose later the one that suits me best.
     2. As a registered user, I want to see my past and planned trips so that I know what I already did and what is still to come.
     3. As a registered user, I want to plan a route for a chosen trip with Google Maps, so that I visualize my trip.
     
@@ -64,23 +66,20 @@ title: Functional requirements - High level
     1. As a registered user, I want to rate an activity with up to five stars so that I can get personalized recommendations based on my previous experiences.
     2. As a registered user, I want to mark which stories I like (thumbs up) so that I can get personalized recommendations based on my interests.
     
-11. Story Telling
-    1. As a user, I want to see recommended stories on the home page so that I can quickly discover relevant content that matches my interests.
-   
-12. Additional Features
+11. Additional Features
     1. As a user, I want to get informed about tram lines and tram tram stops so that I can explore the city via tram.
     2. As a user, I want to access podcasts from locals so that I can learn about authentic experiences.
     3. As a user, I want to check the FAQ so that I can get answers to the most asked questions.
 
 **Won't have**
 ---
-13. Recommendation Engine (Advanced Features)
+12. Recommendation Engine (Advanced Features)
     1. As a registered user, I want to discover stories and activities according to my age so that the recommendations are adapted to me.
     
-14. Multiple Language Support
+13. Multiple Language Support
     1. As a user I want to change the language to other languages than English, Estonian and Finnish so that I can understand all the information in my preferred language.
 
-15. Content Creation and Management
+14. Content Creation and Management
     1. As a writer, I want to create and save drafts of my articles so that I can refine my content before submitting the draft.
     2. As a content moderator, I want to review and approve or reject writers' submissions so that only appropriate content is published on the platform.
     3. As a content moderator, I want to optimize my articles for search engines during the draft phase so that they can rank higher in search results once published.
