@@ -67,11 +67,3 @@ Something is considered ready to be delivered to the customer for review when it
 **What is the definition of DONE on a task?**
 
 The corresponding user story/ requirement has to be closed, meaning that the code for the functionality is completed and reviewed, tests are written and passed and there are no known bugs.
-
-# Task overview
-TODO: List of all tasks you currently foresee need to be delivered in order to complete the project (PP9)
-Tasks are planned into iterations, given priorities, have assignees, and they contain initial estimation about the amount of work involved. (PP10)
-Tasks should have descriptions, and the latter should be understandable. (PP11)
-The tasks and their deliverables for the second iteration (at least) must be detailed in your Issue Board. (PP12)
-The tasks of the second iteration are defined at the proper level of granularity (90% of tasks take less than 16 hours, no task is larger than 40 hours). (PP13)
-
