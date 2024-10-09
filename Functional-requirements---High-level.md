@@ -4,6 +4,7 @@ title: Functional requirements - High level
 
 
 
+
 **Must have**
 ---
 1. Filtering and Search for Activities
@@ -24,10 +25,11 @@ title: Functional requirements - High level
     
 4. User Account Management
     1. As a registered user, I want to log in to the system so that I manage my bookmarked activities.
-    2. As a registered user, I want to log out of my account so that I can ensure my personal information and preferences remain secure.
+    2. As a registered user, I want to log out of my account so that no other people can access my account from the same computer.
     3. As a registered user, I want to update my profile information so that it stays up to date. 
-    4. As a registered user, I want to reset my password in case I forget it so that I can regain access to my account.
+    4. As a registered user, I want to reset my password, so that I can regain access to my account in case I forget my password.
     5. As a registered user, I want to delete my account, so that my data is not stored in the system anymore.
+    6. As a registered user, I want to update my password, so that I can change my old password by a new one.
     
 5. Privacy/ Security
     1. As a registered user, I want to view the website's privacy policy and terms of service so that I understand how my data is being used.
