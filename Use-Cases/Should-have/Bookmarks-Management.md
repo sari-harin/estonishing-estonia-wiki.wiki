@@ -34,6 +34,21 @@
 | -> <br> <- | 1.a.1 The user clicks the sign again to undo his action. <br> 1.a.2 The system marks the activity as NOT bookmarked and deletes it from the user's bookmarks list. |
 
 ## UC-7.3: All Bookmarks
+| Use Case UC-7.3: | Bookmarks Managagement - All Bookmarks |
+| ---------------- | -------------------------- |
+| Related Requirements: | [FR-7.3](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
+| Related Issues: | #15, #39 |
+| Initiating Actor:  | User |
+| Actor's Goal: | The user wants to access a list of all their bookmarked activitites. |
+| Participating Actors: | None |
+| Preconditions: | The user is logged in. |
+| Postconditions: | A list of bookmarked activities is displayed. |
+| Flow of Events for Main Success Scenario: | |
+| -> | 1. The user navigates to the bookmarks page. |
+| <- | 2. The system shows all activities bookmarked by the user in a list. |
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| 2.a No activities bookmarked. | |
+| <- | 2.a.1 The system informs the user that no activities were bookmarked so far. <br> 2.a.2 The system prompts the user to return to the activity search. |
 
 ## UC-7.4: Selecting Bookmarks
 
