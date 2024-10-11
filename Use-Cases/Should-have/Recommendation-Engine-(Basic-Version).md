@@ -4,7 +4,7 @@
 | Related Requirements: | [FR-6.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
 | Related Issues: | #15, #35 |
 | Initiating Actor:  | User |
-| Actor's Goal: | The user wants to see recommended stories. |
+| Actor's Goal: | The user wants to see recommended stories on the home page. |
 | Participating Actors: | None |
 | Preconditions: | The system has access to stored data of user search history and preferences, e.g. via cookies or user account control. |
 | Postconditions: | Relevant stories are displayed on the home page. |
