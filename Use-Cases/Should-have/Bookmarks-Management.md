@@ -48,7 +48,7 @@
 | <- | 2. The system shows all activities bookmarked by the user in a list. |
 | Flow of Events for Extensions (Alternate Scenarios): | |
 | 2.a No activities bookmarked. | |
-| <- | 2.a.1 The system informs the user that no activities were bookmarked so far. <br> 2.a.2 The system prompts the user to return to the activity search. |
+| <- <br> <- | 2.a.1 The system informs the user that no activities were bookmarked so far. <br> 2.a.2 The system prompts the user to return to the activity search. |
 
 ## UC-7.4: Selecting Bookmarks
 | Use Case UC-7.4: | Bookmarks Management - Selecting Bookmarks |
