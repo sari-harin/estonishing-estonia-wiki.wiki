@@ -85,7 +85,12 @@
 | <- | 8. The system verifies that both passwords coincide. |
 | <- | 9. The system redirects the user to the login page. |
 | Flow of Events for Extensions (Alternate Scenarios): | |
-| <- <br> <- <br> <- | 8.a Password not coinciding <br> 8.a.1 The system informs the user that passwords are not coinciding. <br> 8.a.2 The system prompts the user to adjust the passwords. |
+| 3.a User does not confirm email address. |
+| <- <br> -> | 3.a.1 The system prompts the user to update the email address <br> 3.a.2 The user updates the email adress in the corresponding field. <br> Continue with 2. |
+| 5.a User does not open link within 24 hours | |
+| <- | 5.a.1. The system keeps the old password in the database. |
+| 8.a Password not coinciding | |
+| <- <br> <- | 8.a.1 The system informs the user that passwords are not coinciding. <br> 8.a.2 The system prompts the user to adjust the passwords. |
 
 ## UC-4.5: Delete Account
 | Use Case UC-4.5: | User Account Management - Delete Account |
@@ -107,3 +112,28 @@
 | <- | 7. The system redirects the user to the home page. |
 | Flow of Events for Extensions (Alternate Scenarios): | |
 | -> <br> -> <br> <- | 5.a Process termination by user <br> 5.a.1 The user cancels the deletion process. <br> 5.a.2 The system redirects the user to the profile page. |
+
+## UC-4.6: Change Password
+| Use Case UC-4.6: | User Account Managment - Change Password |
+| ---------------- | -------------------------- |
+| Related Requirements: | [FR-4.6](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#must-have) |
+| Related Issues: | #15, #58 |
+| Initiating Actor:  | User |
+| Actor's Goal: | The user wants to change their password via the profile page. |
+| Participating Actors: | None |
+| Preconditions: | The user is logged in. |
+| Postconditions: | The old password is replaced by the new one in the database. |
+| Flow of Events for Main Success Scenario: | |
+| -> | 1. The user navigates to the profile page.|
+| <- | 2. The system displays the profile information and a "change password" button. |
+| -> | 3. The user clicks the "change password" button. |
+| <- | 4. The system displays a form with two password fields (new password and repeat password). |
+| -> | 5. The user types in a new password twice. |
+| <- | 6. The system verifies that both passwords coincide. |
+| -> | 7. The user confirms to change the password. |
+| <- | 8. The system saves the new password to the database. |
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| 6.a Passwords do not coincide | |
+| <- <br> <- | 6.a.1 The system informs the user that passwords are not coinciding. <br> 6.a.2 The system prompts the user to adjust the passwords. |
+| 7.a Process cancellation | |
+| -> <br> <- | 7.a.1 The user cancels the process. <br> 7.a.2 The system closes the password form. |
