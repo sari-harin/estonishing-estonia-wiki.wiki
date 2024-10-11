@@ -69,4 +69,27 @@
 | 3.a Add to trip | |
 | -> <br> <- <br> -> <br> <- | 3.a.1 The user selects the "add to trip" option. <br> 3.a.2 The system opens a dialogue with saved trips from which the user can choose one. <br> 3.a.3 The user chooses a trip. <br> 3.a.4 The system adds the selected activities to the trip and closes the dialogue. |
 
-## UC-7.5: Saving Bookmarks
+## UC-7.5: Saving Bookmarks to Trips
+| Use Case UC-7.5: | Bookmarks Management - Saving Bookmarks to Trips |
+| ---------------- | -------------------------- |
+| Related Requirements: | [FR-7.5](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
+| Related Issues: | #15, #41 |
+| Initiating Actor:  | User |
+| Actor's Goal: | The user wants to save bookmarks to different planned trips from the trips page. |
+| Participating Actors: | None |
+| Preconditions: | The user is logged in. |
+| Postconditions: | The user constructed a new trip with activities from their bookmarks list. |
+| Flow of Events for Main Success Scenario: | |
+| -> | 1. The user navigates to the trips page. |
+| <- | 2. The system shows all planned trips and an "add a trip" option. |
+| -> | 3. The user chooses the "add a trip" option. |
+| <- | 4. The system prompts the user to add a name to the trip. |
+| -> | 5. The user enters a trip name. |
+| <- | 6. The system displays the list of bookmarked activities to choose from. |
+| -> | 7. The user selects at least one activity from the list and adds it to the trip. |
+| <- | 8. The system displays the new trip with all selected activities. | 
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| 5.a Trip name already taken in planned trips | |
+| <- <br> -> | 5.a.1 The system informs the user that they have already a planned trip with the same name and prompts them to enter a new name. <br> 5.a.2 Continue with 5. |
+| 6.a No activities bookmarked by the user | |
+| -> | 6.a.1 The system informs the user that they have not bookmarked any activities and prompts them to return to the home page. |
