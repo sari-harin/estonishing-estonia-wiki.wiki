@@ -51,5 +51,22 @@
 | <- | 2.a.1 The system informs the user that no activities were bookmarked so far. <br> 2.a.2 The system prompts the user to return to the activity search. |
 
 ## UC-7.4: Selecting Bookmarks
+| Use Case UC-7.4: | Bookmarks Management - Selecting Bookmarks |
+| ---------------- | -------------------------- |
+| Related Requirements: | [FR-4.4](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
+| Related Issues: | #15, #40 |
+| Initiating Actor:  | User |
+| Actor's Goal: | The user wants to select bookmarks in order to refine them. |
+| Participating Actors: | None |
+| Preconditions: | The user is logged in and currently at the bookmarks page. |
+| Postconditions: | The selected bookmark is refined (deleted or added to a trip). |
+| Flow of Events for Main Success Scenario: | |
+| -> | 1. The user selects at least one bookmark. |
+| <- | 2. The system displays the options "delete" and "add to trip".|
+| -> | 3. The user selects the "delete" option. |
+| <- | 4. The system deletes the selected bookmarks from the list. |
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| 3.a Add to trip | |
+| -> <br> <- <br> -> <br> <- | 3.a.1 The user selects the "add to trip" option. <br> 3.a.2 The system opens a dialogue with saved trips from which the user can choose one. 3.a.3 The user chooses a trip. <br> 3.a.4 The system adds the selected activities to the trip and closes the dialogue. |
 
 ## UC-7.5: Saving Bookmarks
