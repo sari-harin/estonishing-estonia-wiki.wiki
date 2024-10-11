@@ -18,3 +18,22 @@
 | <- | 2.a.1 The system displays most popular stories on the home page. |
 
 ## UC-6.2: Marking Done Activities
+| Use Case UC-6.2: | Recommendation Engine - Marking Done Activities |
+| ---------------- | -------------------------- |
+| Related Requirements: | [FR-6.2](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
+| Related Issues: | #15, #36 |
+| Initiating Actor:  | User |
+| Actor's Goal: | The user wants to mark an activity as done. |
+| Participating Actors: | None |
+| Preconditions: | The user is logged in. |
+| Postconditions: | The desired activity is marked as done and will be considered in the user's search behaviour by the recommendation engine. |
+| Flow of Events for Main Success Scenario: | |
+| -> | 1. The user navigates to the detailed view of an activity (via search results page, trips page or bookmarks page). |
+| <- | 2. The system displays a "mark as done" button. |
+| -> | 3. The user clicks the "mark as done" button. |
+| <- | 4. The system asks the user to confirm the action. |
+| -> | 5. The user confirms the action. |
+| <- | 6. The system adds the activity to the user data in the database. |
+| Flow of Events for Extensions (Alternate Scenarios): | |
+| 5.a Action cancellation | |
+| -> <br> <- | 5.a.1 The user cancels the action. <br> 5.a.2 The system closes the confirmation dialogue and shows the detailed activity view again. |
