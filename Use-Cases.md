@@ -20,6 +20,4 @@ The Use Cases are divided following to the MoSCoW prioritization:
 * Won't have:
   * [Content Creation and Management](Use Cases/Won't have/Content Creation and Management)
   * [Multiple Language Support](Use Cases/Won't have/Multiple Language Support)
-  * [Recommendation Engine - Advanced Features](Use Cases/Won't have/Recommendation Enginge %28Advanced Features%29)
-
-They can be found in the above listed dropdowns. 
+  * [Recommendation Engine - Advanced Features](Use Cases/Won't have/Recommendation Enginge %28Advanced Features%29) 
