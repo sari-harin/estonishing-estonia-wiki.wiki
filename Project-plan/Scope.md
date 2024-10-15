@@ -42,7 +42,7 @@
 
 ### Tasks:
 1. Filtering and Search for Activities:
-     * Task 1.1: Backend Development for Search Feature
+     * Task 1.1: Backend Development for Search Feature #56 
      * Task 1.2: Frontend Development for Search Form. #10 
 2. Account Creation:
      * Task 2.1: Backend Development for Sign-Up Feature. #11 
@@ -53,7 +53,7 @@
 4. Continuous Integration (CI) Setup:
      * Task 4.1: Automate Build and Test Processes #18 
 5. Privacy and Security Setup:
-     * Task 5.1: Privacy Policy and Cookie Consent
+     * Task 5.1: Privacy Policy and Cookie Consent #73 #74 
 6. Use Case Specifications. #15 
 
 ### Deliverables:
