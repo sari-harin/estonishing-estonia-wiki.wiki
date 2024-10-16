@@ -1,7 +1,7 @@
 ## Home Page
 ![HomePage](uploads/56a2b16dc42e3b53c4a7ae364f20587f/HomePage.png)
 
-## Activity Search - Results Page
+## Results Page (Activity Search)
 ![ResultsPage](uploads/b95cb4d2bd5d0d22fd51af5a417a89df/ResultsPage.png)
 
 ## Sign Up Page
