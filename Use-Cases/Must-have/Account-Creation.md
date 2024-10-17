@@ -11,12 +11,12 @@
 <td>Related Requirements:</td>
 <td>
 
-#6
+#6, #11, #12 
 </td>
 </tr>
 <tr>
 <td>Initiating Actor:</td>
-<td>User.</td>
+<td>User</td>
 </tr>
 <tr>
 <td>Actor's Goal:</td>
@@ -24,7 +24,7 @@
 </tr>
 <tr>
 <td>Participating Actors:</td>
-<td>User.</td>
+<td>None</td>
 </tr>
 <tr>
 <td>Preconditions:</td>
@@ -54,7 +54,7 @@ The user must have:
 </td>
 <td>
 
-1. The user clicks on the registration page.
+1. The user navigates to the sign up page.
 </td>
 </tr>
 <tr>
@@ -64,7 +64,7 @@ The user must have:
 </td>
 <td>
 
-2. The website redirects the user to the registration page.
+2. The website redirects the user to the sign up page.
 
    The user must see two buttons:
    * "Facebook": sign in with a Facebook account
