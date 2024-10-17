@@ -1,5 +1,5 @@
-## UC-2.1: Recommended Activity Description
-| Use Case UC-2.1: | Viewing Activities - Recommended Activity Description |
+## UC-2.1: Activity Description
+| Use Case UC-2.1: | Viewing Activities - Activity Description |
 | ---------------- | -------------------------- |
 | Related Requirements: | As a user, I want to access a short description of a recommended activity so that I can retrieve more information about it. |
 | Related Issues: | #15, #24 |
