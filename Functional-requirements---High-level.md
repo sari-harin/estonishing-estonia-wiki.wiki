@@ -10,6 +10,7 @@ title: Functional requirements - High level
 
 
 
+
 **Must have**
 ---
 1. Filtering and Search for Activities
@@ -43,21 +44,22 @@ title: Functional requirements - High level
 **Should-have**
 ---
 6. Recommendation Engine for Stories (Basic Version)
-    1. As a user, I want to see stories based on my activity search behaviour so that the recommended stories suit my interests.
+    1. As a user, I want to see stories based on my activity search behaviour on the homepage so that I can quickly discover relevant content that matches my interests.
     2. As a registered user, I want to mark which activities I have done afterwards so that I can get recommended stories based on my previous behavior.
-    3. As a user, I want to see recommended stories on the home page so that I can quickly discover relevant content that matches my interests.
  
 7. Bookmarks Management
     1. As a registered user, I want to mark my favorite activities from the list with a bookmark, so that I don’t loose track of them.
     2. As a registered user, I want to mark a favorite activity from the detailed view with a bookmark, so that I can return to it later. 
     3. As a registered user, I want to see all my bookmarks in a list so that I can keep overview of them.
-    4. As a registered user, I want to select bookmarks from the list so that I can delete them from the list or add them to a planned trip.
-    5. As a registered user, I want to save my bookmarks in different planned trips so that I can group them for different purposes.
+    4. As a registered user, I want to select bookmarks from the list in order to delete them from the list so that I can update the list any time.
+    5. As a registered user, I want to select bookmarks from the list in order to add them to a trip so that I can group my activites in different planned trips.
     
 8. Planning and Building Trips
-    1. As a registered user, I want to save several planned trips so that I can choose later the one that suits me best.
-    2. As a registered user, I want to see my past and planned trips so that I know what I already did and what is still to come.
+    1. As a registered user, I want to create a new planned trip with a set of activities so that I can choose later the trip that suits me best.
+    2. As a registered user, I want to save a trip as planned so that I know what I already did and what is still to come.
     3. As a registered user, I want to plan a route for a chosen trip with Google Maps, so that I visualize my trip.
+    4. As a registered user, I want to delete a planned trip so that I can get rid of trips that are not interesting any more.
+    5. As a registered user, I want to delet an activity from a planned trip so that I can modify trips according to my wishes. 
     
 9. User Experience
     1. As a user, I want to see a picture for each activity so that I get an impression of what to expect from it. 
