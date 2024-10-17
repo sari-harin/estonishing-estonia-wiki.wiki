@@ -11,6 +11,7 @@ title: Functional requirements - High level
 
 
 
+
 **Must have**
 ---
 1. Filtering and Search for Activities
@@ -56,7 +57,7 @@ title: Functional requirements - High level
     
 8. Planning and Building Trips
     1. As a registered user, I want to create a new planned trip with a set of activities so that I can choose later the trip that suits me best.
-    2. As a registered user, I want to save a trip as planned so that I know what I already did and what is still to come.
+    2. As a registered user, I want to mark a planned trip as done so that I know what I already did and what is still to come.
     3. As a registered user, I want to plan a route for a chosen trip with Google Maps, so that I visualize my trip.
     4. As a registered user, I want to delete a planned trip so that I can get rid of trips that are not interesting any more.
     5. As a registered user, I want to delet an activity from a planned trip so that I can modify trips according to my wishes. 
