@@ -30,4 +30,5 @@
 | -> | 3. The user accepts the cookie policy. |
 | <- | 4. The system saves the user's preference and redirects the user to the home page. |
 | Flow of Events for Extensions (Alternate Scenarios): | |
-| -> <br> <- | 3.a The user declines the cookies. <br> 3.a.1 The system saves the user's preference and redirects them to the home page. |
+| 3.a User declines cookies | |
+| <- | 3.a.1 The system saves the user's preference and redirects them to the home page. |
