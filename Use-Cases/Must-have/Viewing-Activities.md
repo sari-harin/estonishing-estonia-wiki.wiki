@@ -12,7 +12,8 @@
 | -> | 1. The user chooses an activity from the list. |
 | <- | 2. The system opens the detailed view of the activity, including a short description. |
 | Flow of Events for Extensions (Alternate Scenarios): | |
-| <- | 2.a No description available in the database. <br> 2.a.1 The system informs the user that a description for the activity is not available. <br> 2.a.2 The system prompts the user to go back to the results page. |
+| 2.a No description available in the database |
+| <- <br> <- | 2.a.1 The system informs the user that a description for the activity is not available. <br> 2.a.2 The system prompts the user to go back to the results page. |
 
 ## UC-2.2: Opening Hours
 | Use Case UC-2.2: | Viewing Activities - Opening hours |
@@ -29,7 +30,8 @@
 | <- | 2. The system requests the opening hours for this activity from the Google Places API. |
 | <- | 3. The system receives and displays the up-to-date opening hours. |
 | Flow of Events for Extensions (Alternate Scenarios): | |
-| <- | 3.a No opening hours available. <br> 3.a.1 The system displays "not available" in the opening hours section of the detailed activity view. |
+| 3.a No opening hours available | | 
+| <- | 3.a.1 The system displays "not available" in the opening hours section of the detailed activity view. |
 
 ## UC-2.3: Location
 | Use Case UC-2.3: | Viewing Activities - Location |
@@ -46,4 +48,5 @@
 | <- | 2. The system requests the location for this activity from the Google Maps Embed API. |
 | <- | 3. The system receives and displays the location. |
 | Flow of Events for Extensions (Alternate Scenarios): | |
-| <- | 3.a No location available. <br> 3.a.1 The system displays "not available" in the location section of the detailed activity view. |
+| 3.a No location available | |
+| <- | 3.a.1 The system displays "not available" in the location section of the detailed activity view. |
