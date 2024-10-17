@@ -6,3 +6,13 @@
 
 ## Sign Up Page
 ![SignUpPage](uploads/612c157818f1f935387d1df3728bfb87/SignUpPage.png)
+
+## Login Page
+
+## Profile Page
+
+### Bookmarks Page (under Profile)
+
+### My Trips Page (under Profile)
+
+## Plan My Trip Page
