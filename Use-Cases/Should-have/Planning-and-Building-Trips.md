@@ -2,7 +2,8 @@
 | Use Case UC-8.1: | Planning and Building Trips - Create New Trip |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-8.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #42 |
+| Related Issues: | #15, #42, #84, #85 |
+| Related Desings: | |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to create a new trip containing some selected bookmarks. |
 | Participating Actors: | None |
@@ -25,7 +26,8 @@
 | Use Case UC-8.2: | Planning and Building Trips - Mark Trip as Done |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-8.2](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #43 |
+| Related Issues: | #15, #43, #84, #85 |
+| Related Desings: | | 
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to distinguish between past and planned trips on the My Trips page. |
 | Participating Actors: | None |
@@ -44,7 +46,8 @@
 | Use Case UC-8.3: | Planning and Building Trips - Planning a Route (Google Maps) |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-8.3](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #44  |
+| Related Issues: | #15, #44, #84, #85 |
+| Related Desings: | |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to plan the route for a trip using Google Maps. |
 | Participating Actors: | Google Maps |
@@ -63,7 +66,8 @@
 | Use Case UC-8.4: | Planning and Building trips - Delete Planned Trip |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-8.4](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #87  |
+| Related Issues: | #15, #87, #84, #85 |
+| Related Designs: | |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to remove a planned trip from the My Trips page. |
 | Participating Actors: | None |
@@ -82,7 +86,8 @@
 | Use Case UC-8.5: | Planning and Building Trips - Delete Activity from Planned Trip |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-8.5](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #88 |
+| Related Issues: | #15, #88, #84, #85 |
+| Related Designs: | |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to remove an activity from a planned trip. |
 | Participating Actors: | None |
