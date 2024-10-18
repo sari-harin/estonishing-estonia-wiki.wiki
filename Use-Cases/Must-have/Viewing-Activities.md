@@ -3,6 +3,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | As a user, I want to access a short description of a recommended activity so that I can retrieve more information about it. |
 | Related Issues: | #15, #24 |
+| Related Designs: | [Results Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#results-page-activity-search), [Detailed View (Activity)](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#detailed-view-activity) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user can see the detailed view of a listed activity. |
 | Participating Actors: | None |
@@ -20,6 +21,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | As a user, I want to access up-to-date information about opening hours so that I can plan my trip accordingly. |
 | Related Issues: | #15, #25 |
+| Related Designs: | [Results Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#results-page-activity-search), [Detailed View (Activity)](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#detailed-view-activity) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user is able to see up-to-date opening hours for an activity. |
 | Participating Actors/ Systems: | Google Places API |
@@ -38,6 +40,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | As a user, I want to see the location of an activity on Google Maps so that I can plan my trip. |
 | Related Issues: | #15, #26 |
+| Related Designs: | [Results Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#results-page-activity-search), [Detailed View (Activity)](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#detailed-view-activity) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user is able to see the location of an activity. |
 | Participating Actors/ Systems: | Google Maps Embed API |
