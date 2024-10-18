@@ -19,11 +19,11 @@
 | 2.a No search results | 
 | \<- | 2.a.1 The system informs the user that no activites match their search request and prompts them to go back to the home page. |
 | **Acceptance Tests** | | 
-| Test 1: Main flow | |
+| **Test 1**: Main flow | |
 | Test Description | Verify that the system shows a list of matching activities on the results page. |
 | Steps | <ul><li>Specify search qualifiers on the Home Page as follows: interests=handicrafts+cooking, duration=2h, location=Tallinn. Leave the other fields empty.</li><li>Press search button.</li></ul> |
 | Expected Outcome | The website shows the results page with matching activities, e.g. "Vorstiabi at Nõmme Market". | 
-| Test 2: Alternate Flow (No search results) | |
+| **Test 2**: Alternate Flow (No search results) | |
 | Test Description | Verify that an informative message is displayed when no matching activities are available. |
 | Steps | <ul><li>Specify search qualifiers on the Home Page as follows: interests=motor sports+religious, season=winter, duration=5h, location=Tartu. Leave the other fields empty.</li><li>Press search button.</li></ul> |
 | Expected Outcome | The website shows the results page with the message "No activities found. Please refine your search." | 
@@ -46,11 +46,11 @@
 | 2.a No activities available. | |
 | <- <br> <- | 2.a.1 The system informs the user that no activities are available. <br> 2.a.2 The system prompts the user to check back later. |
 | **Acceptance Tests** | | 
-| Test 1: Main flow | |
+| **Test 1**: Main flow | |
 | Test Description | Verify that the system shows a list of all activities on the results page. |
 | Steps | <ul><li>Press search button without specifying any qualifiers.</li></ul> |
 | Expected Outcome | The website shows the results page with all available activities. | 
-| Test 2: Alternate Flow (No activities available) | |
+| **Test 2**: Alternate Flow (No activities available) | |
 | Test Description | Verify that an informative message is displayed when no activities are available. |
 | Steps | <ul><li>Press search button without specifying any qualifiers.</li></ul> |
 | Expected Outcome | The website shows the results page with the message "No activities found. Please come back at a later point." | 
@@ -75,15 +75,15 @@
 | 2.a No activity matches filters. | |
 | <- <br> <- | 2.a.1 The system informs the user that there is no suitable activity available. <br> 2.a.2 The system prompts the user to change filters again. |
 | **Acceptance Tests** | | 
-| Test 1: Main flow | |
+| **Test 1**: Main flow | |
 | Test Description | Verify that the results updates accordingly after changing filters on the results page. |
 | Steps | <ul><li>Add the following qualifier: interests=religious.</li><li>Press search button2</li></ul> |
 | Expected Outcome | The results page updates and shows only activities with the "religious" tag. |
-| Test 2: Alternate Flow (User clears all filters) | |
+| **Test 2**: Alternate Flow (User clears all filters) | |
 | Test Description | Verify that the search is resetted when clearing all filters. |
 | Steps | <ul><li>Clear each of the selected filters on the results page. </li><li>Press search button.</li></ul> |
 | Expected Outcome | The website shows the results page with all available activities. | 
-| Test 3: Alternate Flow (No activity matches filters) |
+| **Test 3**: Alternate Flow (No activity matches filters) |
 | Test Description | Verify that an informative message is displayed when no activities are available. |
 | Steps | <ul><li>Add the following qualifiers: interests=motor sport, social aspects=child-friendly</li><li>Press search button.</ul> |
 | Expected Outcome | The website updates the results page and shows the message "No activities found. Please refine your search." | 
