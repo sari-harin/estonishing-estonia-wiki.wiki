@@ -1,8 +1,8 @@
 ## UC-4.1: Log In
 | Use Case UC-4.1: | User Account Managment - Log In |
 | ---------------- | -------------------------- |
-| Related Requirements: | As a registered user, I want to log in to the system so that I manage my bookmarked activities. |
-| Related Issues: | #15, #28 |
+| Related Requirements: | [FR-4.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#must-have) |
+| Related Issues: | #15, #28, #77, #78 |
 | Related Designs: | [Login Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#login-page) | 
 | Initiating Actor:  | Registered user |
 | Actor's Goal: | The user logs in to the system using either email, Google or Facebook account. |
@@ -25,8 +25,8 @@
 ## UC-4.2: Log Out
 | Use Case UC-4.2: | User Account Management - Log Out |
 | ---------------- | -------------------------- |
-| Related Requirements: | As a registered user, I want to log out of my account so that I can ensure my personal information and preferences remain secure. |
-| Related Issues: | #15, #29 |
+| Related Requirements: | [FR-4.2](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#must-have) |
+| Related Issues: | #15, #29, #77, #78 |
 | Related Designs: | [Any page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs) |
 | Initiating Actor:  | Registered user |
 | Actor's Goal: | The user logs out of the system. |
@@ -45,8 +45,8 @@
 ## UC-4.3: Updating Profile Information
 | Use Case UC-4.3: | User Account Management - Updating Profile Information |
 | ---------------- | -------------------------- |
-| Related Requirements: | As a registered user, I want to update my profile information so that it stays up to date. |
-| Related Issues: | #15, #30 |
+| Related Requirements: | [FR-4.3](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#must-have) |
+| Related Issues: | #15, #30, #77, #78 |
 | Related Designs: | [Profile Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#profile-page) |
 | Initiating Actor:  | Registered user |
 | Actor's Goal: | The user changes the first or last name saved in the profile. |
@@ -67,8 +67,8 @@
 ## UC-4.4: Reset Password
 | Use Case UC-4.4: | User Account Management - Reset Password |
 | ---------------- | -------------------------- |
-| Related Requirements: | As a registered user, I want to reset my password in case I forget it so that I can regain access to my account. |
-| Related Issues: | #15, #31 |
+| Related Requirements: | [FR-4.4](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#must-have) |
+| Related Issues: | #15, #31, #77, #78 |
 | Related Designs: | [Login Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#login-page) |
 | Initiating Actor: | Registered user |
 | Actor's Goal: | The user chooses a new password. |
@@ -96,8 +96,8 @@
 ## UC-4.5: Delete Account
 | Use Case UC-4.5: | User Account Management - Delete Account |
 | ---------------- | -------------------------- |
-| Related Requirements: | As a registered user, I want to delete my account, so that my data is not stored in the system anymore. |
-| Related Issues: | #15, #32 |
+| Related Requirements: | [FR-4.5](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#must-have) |
+| Related Issues: | #15, #32, #77, #78 |
 | Related Designs: | [Profile Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#profile-page) |
 | Initiating Actor:  | Registered user |
 | Actor's Goal: | The user is able to delete their account. |
@@ -120,7 +120,7 @@
 | Use Case UC-4.6: | User Account Managment - Change Password |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-4.6](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#must-have) |
-| Related Issues: | #15, #58 |
+| Related Issues: | #15, #58, #77, #78 |
 | Related Designs: | [Profile Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#profile-page) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to change their password via the profile page. |
