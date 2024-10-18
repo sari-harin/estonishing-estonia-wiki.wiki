@@ -1,8 +1,8 @@
 ## UC-2.1: Activity Description
 | Use Case UC-2.1: | Viewing Activities - Activity Description |
 | ---------------- | -------------------------- |
-| Related Requirements: | As a user, I want to access a short description of a recommended activity so that I can retrieve more information about it. |
-| Related Issues: | #15, #24 |
+| Related Requirements: | [FR-2.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#must-have) |
+| Related Issues: | #15, #24, #75, #76 |
 | Related Designs: | [Results Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#results-page-activity-search), [Detailed View (Activity)](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#detailed-view-activity) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user can see the detailed view of a listed activity. |
@@ -19,8 +19,8 @@
 ## UC-2.2: Opening Hours
 | Use Case UC-2.2: | Viewing Activities - Opening hours |
 | ---------------- | -------------------------- |
-| Related Requirements: | As a user, I want to access up-to-date information about opening hours so that I can plan my trip accordingly. |
-| Related Issues: | #15, #25 |
+| Related Requirements: | [FR-2.2](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#must-have) |
+| Related Issues: | #15, #25, #75, #76 |
 | Related Designs: | [Results Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#results-page-activity-search), [Detailed View (Activity)](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#detailed-view-activity) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user is able to see up-to-date opening hours for an activity. |
@@ -38,8 +38,8 @@
 ## UC-2.3: Location
 | Use Case UC-2.3: | Viewing Activities - Location |
 | ---------------- | -------------------------- |
-| Related Requirements: | As a user, I want to see the location of an activity on Google Maps so that I can plan my trip. |
-| Related Issues: | #15, #26 |
+| Related Requirements: | [FR-2.3](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#must-have) |
+| Related Issues: | #15, #26, #75, #76 |
 | Related Designs: | [Results Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#results-page-activity-search), [Detailed View (Activity)](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#detailed-view-activity) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user is able to see the location of an activity. |
