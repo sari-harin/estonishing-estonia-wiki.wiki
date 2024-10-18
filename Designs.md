@@ -20,3 +20,5 @@
 ### My Trips Page (under Profile)
 
 ## Plan My Trip Page
+
+## Privacy Policy Page
