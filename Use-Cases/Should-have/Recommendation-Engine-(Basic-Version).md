@@ -2,7 +2,8 @@
 | Use Case UC-6.1: | Recommendation Engine - Story Recommendations |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-6.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #35 |
+| Related Issues: | #15, #35, #82, #83 |
+| Related Designs: | [Home Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#home-page) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to see recommended stories on the home page. |
 | Participating Actors: | None |
@@ -21,7 +22,8 @@
 | Use Case UC-6.2: | Recommendation Engine - Marking Done Activities |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-6.2](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #36 |
+| Related Issues: | #15, #36, #75, #76 |
+| Related Designs: | [Detailed View (Activity)](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#detailed-view-activity) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to mark an activity as done. |
 | Participating Actors: | None |
