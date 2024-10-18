@@ -6,6 +6,7 @@
 |------------------|-----------------------------------------------------------|
 | Related Requirements: | [FR-1.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#must-have) | 
 | Related Issues: | #5, #10, #56 |
+| Related Designs: | [Home Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#home-page), [Results Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#results-page-activity-search) |
 | Initiating Actor: | User |
 | Actor's Goal: | The user finds a list of activities that match with the search request. |
 | Participating Actors: | None |
@@ -23,6 +24,7 @@
 | --------------- | --------------------------|
 | Related Requirements: | As a user, I want to search for all available activities so that I do not limit the recommendations. | 
 | Related Issues: | #15, #22, #10 |
+| Related Designs: | [Home Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#home-page), [Results Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#results-page-activity-search) |
 | Initiating Actor:        |  User |
 | Actor's Goal:            |  The user finds a list of all available activities. |
 | Participating Actors:    |  None |
@@ -40,6 +42,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | As a user, I want to change filters after committing the search request so that I can add or delete filters on the go. |
 | Related Issues: | #15, #23 |
+| Related Designs: | [Results Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#results-page-activity-search) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user finds an updated list of filtered activities. |
 | Participating Actors: | None |
@@ -53,4 +56,3 @@
 | <- | 1.a.1  The system displays a list of all available activities without any filters applied, effectively resetting the search. |
 | 2.a No activity matches filters. | |
 | <- <br> <- | 2.a.1 The system informs the user that there is no suitable activity available. <br> 2.a.2 The system prompts the user to change filters again. |
-
