@@ -14,8 +14,8 @@ The Use Cases are divided following to the MoSCoW prioritization:
   * [Recommendation Engine - Basic Version](Use Cases/Should have/Recommendation Engine %28Basic Version%29)
   * [User Experience](Use Cases/Should have/User Experience)
 * Could have:
-  * [Additional Features](Use Cases/Could have/Additional Features)
   * [Ratings](Use Cases/Could have/Ratings)
+  * [Additional Features](Use Cases/Could have/Additional Features)
 * Won't have:
   * [Content Creation and Management](Use Cases/Won't have/Content Creation and Management)
   * [Multiple Language Support](Use Cases/Won't have/Multiple Language Support)
