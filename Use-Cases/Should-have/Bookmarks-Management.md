@@ -2,7 +2,8 @@
 | Use Case UC-7.1: | Bookmarks Management - Favorite Activities from the List |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-7.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #37  |
+| Related Issues: | #15, #37, #79, #89 |
+| Related Designs: |  |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to bookmark an activity starting from the results page. |
 | Participating Actors: | None |
@@ -20,7 +21,8 @@
 | Use Case UC-7.2: | Bookmarks Management - Favorite Activities from the Detailed View |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-7.2](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #38  |
+| Related Issues: | #15, #38, #79, #89 |
+| Related Designs: | |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to bookmark an activity starting from the detailed activity view page. |
 | Participating Actors: | None |
@@ -37,7 +39,8 @@
 | Use Case UC-7.3: | Bookmarks Managagement - All Bookmarks |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-7.3](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #39 |
+| Related Issues: | #15, #39, #79, #80 |
+| Related Designs: | |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to access a list of all their bookmarked activitites. |
 | Participating Actors: | None |
@@ -54,7 +57,8 @@
 | Use Case UC-7.4: | Bookmarks Management - Selecting Bookmarks |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-4.4](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #40 |
+| Related Issues: | #15, #40, #79, #80 |
+| Related Designs: | |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to select bookmarks in order to refine them. |
 | Participating Actors: | None |
@@ -73,7 +77,8 @@
 | Use Case UC-7.5: | Bookmarks Management - Saving Bookmarks to Trips |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-7.5](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #41 |
+| Related Issues: | #15, #41, #84, #85 |
+| Related Designs: | |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to save bookmarks to different planned trips from the trips page. |
 | Participating Actors: | None |
