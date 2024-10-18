@@ -16,7 +16,6 @@ The Use Cases are divided following to the MoSCoW prioritization:
 * Could have:
   * [Additional Features](Use Cases/Could have/Additional Features)
   * [Ratings](Use Cases/Could have/Ratings)
-  * [Story Telling](Use Cases/Could have/Story telling)
 * Won't have:
   * [Content Creation and Management](Use Cases/Won't have/Content Creation and Management)
   * [Multiple Language Support](Use Cases/Won't have/Multiple Language Support)
