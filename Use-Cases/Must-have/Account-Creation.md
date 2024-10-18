@@ -6,6 +6,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-3.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#must-have) |
 | Related Issues: | #6, #11, #12 |
+| Related Designs: | [Sign Up Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#sign-up-page) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user must have the possibility to sign up with different ways (mail, Facebook or Google account) in order to have its own personal account on the website. |
 | Participating Actors: | None |
