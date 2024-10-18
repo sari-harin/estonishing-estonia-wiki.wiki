@@ -16,7 +16,7 @@
 | \<- | 2\. The system processes the user's search request by searching for matching activities in the database and displays a list of activities on the results page. |
 | Flow of Events for Extensions (Alternate Scenarios): |  |
 | 2.a No search results | 
-| \<- | 2.a.1 The system informs that the user that no activites match their search request and prompts them to go back to the home page. |
+| \<- | 2.a.1 The system informs the user that no activites match their search request and prompts them to go back to the home page. |
 
 ## UC-1.2: Search for All Available Activities
 | Use Case UC-1.2:| Filtering and Search for Activities - Search for All Available Activities|
