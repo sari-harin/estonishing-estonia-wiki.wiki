@@ -3,6 +3,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | As a registered user, I want to view the website's privacy policy and terms of service so that I understand how my data is being used. |
 | Related Issues: | #15, #33 |
+| Related Designs: | [Privacy Policy Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#privacy-policy-page)
 | Initiating Actor:  | User |
 | Actor's Goal: | The user can access website's privacy policy and terms of service. |
 | Participating Actors: | None |
@@ -19,6 +20,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | As a user, I want to be able to accept/ decline cookies so that I keep control of it. |
 | Related Issues: | #15, #34 |
+| Related Designs: | [Home Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#home-page) |
 | Initiating Actor: | User |
 | Actor's Goal: | The user is able to manage cookies when accessing the website. |
 | Participating Actors: | None |
