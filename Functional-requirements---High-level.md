@@ -13,6 +13,7 @@ title: Functional requirements - High level
 
 
 
+
 **Must have**
 ---
 1. Filtering and Search for Activities
@@ -68,11 +69,11 @@ title: Functional requirements - High level
 **Could-have**
 ---
 10. Ratings 
-    1. As a registered user, I want to rate an activity with up to five stars so that I can get personalized recommendations based on my previous experiences.
-    2. As a registered user, I want to mark which stories I like (thumbs up) so that I can get personalized recommendations based on my interests.
+    1. As a registered user, I want to rate an activity with up to five stars so that I can get personalized recommendations based on my previous experiences. ([UC10.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Use%20Cases/Could%20have/Ratings#uc-101-rating-activities))
+    2. As a registered user, I want to mark which stories I like (thumbs up) so that I can get personalized recommendations based on my interests. ([UC10.2](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Use%20Cases/Could%20have/Ratings#uc-102-liking-stories))
     
 11. Additional Features
-    1. As a user, I want to get informed about tram lines and tram tram stops so that I can explore the city via tram.
+    1. As a user, I want to get informed about tram lines and stops so that I can explore the city via tram.
     2. As a user, I want to access podcasts from locals so that I can learn about authentic experiences.
     3. As a user, I want to check the FAQ so that I can get answers to the most asked questions.
 
