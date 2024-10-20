@@ -19,6 +19,6 @@
 
 ### My Trips Page (under Profile)
 
-## Plan My Trip Page
+## Plan a Trip Page
 
 ## Privacy Policy Page
