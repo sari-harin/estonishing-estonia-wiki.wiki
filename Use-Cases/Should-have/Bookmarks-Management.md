@@ -3,7 +3,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-7.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
 | Related Issues: | #15, #37, #79, #89 |
-| Related Designs: |  |
+| Related Designs: | [Results Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#results-page-activity-search) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to bookmark an activity starting from the results page. |
 | Participating Actors: | None |
@@ -22,7 +22,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-7.2](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
 | Related Issues: | #15, #38, #79, #89 |
-| Related Designs: | |
+| Related Designs: | [Detailed Activity View](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#detailed-view-activity) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to bookmark an activity starting from the detailed activity view page. |
 | Participating Actors: | None |
@@ -40,7 +40,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-7.3](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
 | Related Issues: | #15, #39, #79, #80 |
-| Related Designs: | |
+| Related Designs: | [Bookmarks Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#bookmarks-page-under-profile) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to access a list of all their bookmarked activitites. |
 | Participating Actors: | None |
@@ -58,7 +58,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-4.4](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
 | Related Issues: | #15, #40, #79, #80 |
-| Related Designs: | |
+| Related Designs: | [Bookmarks Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#bookmarks-page-under-profile) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to select bookmarks in order to refine them. |
 | Participating Actors: | None |
@@ -78,7 +78,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-7.5](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
 | Related Issues: | #15, #41, #84, #85 |
-| Related Designs: | |
+| Related Designs: | [Bookmarks Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#bookmarks-page-under-profile) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to save bookmarks to different planned trips from the trips page. |
 | Participating Actors: | None |
