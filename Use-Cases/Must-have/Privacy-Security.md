@@ -14,6 +14,12 @@
 | <- | 2. The system redirects the user to the policy and terms page. |
 | -> | 3. The user returns to the previous page by clicking on "return". |
 | <- | 4. The system redirects the user to the previous page. |
+| **Acceptance Tests** | | 
+| **Test 1**: Main flow | |
+| Test Description | Verify that user can access privacy policy and terms of service. |
+| Steps | <ul><li>Click on "Privacy policy and terms of service" from the Home Page.</li><li>After looking at the policies, click "return"</li></ul> |
+| Expected Outcome | User is redirected to Home Page. | 
+ 
 
 ## UC-5.2: Cookies
 | Use Case UC-5.2: | Privacy/ Security - Cookies |
@@ -34,3 +40,12 @@
 | Flow of Events for Extensions (Alternate Scenarios): | |
 | 3.a User declines cookies | |
 | <- | 3.a.1 The system saves the user's preference and redirects them to the home page. |
+| **Acceptance Tests** | | 
+| **Test 1**: Main flow | |
+| Test Description | Verify that cookies can be accepted and preference is stored in the database. |
+| Steps | <ul><li>Access the website.</li><li>Accept cookie policy.</li></ul> |
+| Expected Outcome | User's preference is stored in the database and cookies are used. User is redirected to the Home Page. | 
+| **Test 2**: Alternate Flow (User declines cookies) | |
+| Test Description | Verify that cookies can be declined and preference is stored in the database. |
+| Steps | <ul><li>Access the website.</li><li>Decline cookie policy.</li></ul> |
+| Expected Outcome | User's preference is stored in the database and cookies are not used for the session. User is redirected to the Home Page. | 
