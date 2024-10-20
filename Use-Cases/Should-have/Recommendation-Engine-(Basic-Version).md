@@ -17,6 +17,15 @@
 | Flow of Events for Extensions (Alternate Scenarios): | |
 | 2.a No previous search behaviour available | |
 | <- | 2.a.1 The system displays most popular stories on the home page. |
+| **Acceptance Tests** | | 
+| **Test 1**: Main flow | |
+| Test Description | Verify that user can see recommended stories. |
+| Steps | <ul><li>Log in with a registered test user.</li></ul> |
+| Expected Outcome | Stories displayed on the Home Page match user's interests. | 
+| **Test 2**: Alternate Flow (No previous search behaviour available) | |
+| Test Description | Verify that most popular stories are displayed. |
+| Steps | <ul><li>Register and log in with a new test user.</li></ul> |
+| Expected Outcome | Stories displayed on the Home Page are the most popular stories. | 
 
 ## UC-6.2: Marking Done Activities
 | Use Case UC-6.2: | Recommendation Engine - Marking Done Activities |
@@ -39,3 +48,12 @@
 | Flow of Events for Extensions (Alternate Scenarios): | |
 | 5.a Action cancellation | |
 | -> <br> <- | 5.a.1 The user cancels the action. <br> 5.a.2 The system closes the confirmation dialogue and shows the detailed activity view again. |
+| **Acceptance Tests** | | 
+| **Test 1**: Main flow | |
+| Test Description | Verify that activities can be marked as done. |
+| Steps | <ul><li>Log in with a registered test user.</li><li>Navigate to the detailed view of a bookmarked activity.</li><li>Click the "mark as done" button.</li><li>Confirm.</li></ul> |
+| Expected Outcome | The activity is added to the user data in the database. | 
+| **Test 2**: Alternate Flow (Action cancellation.) | |
+| Test Description | Verify that Marking as Done can be cancelled. |
+| Steps | <ul><li>Log in with a registered test user.</li><li>Navigate to the detailed view of a bookmarked activity.</li><li>Click the "mark as done" button.</li><li>Cancel.</li></ul> |
+| Expected Outcome | Everything is kept in the previous state. | 
