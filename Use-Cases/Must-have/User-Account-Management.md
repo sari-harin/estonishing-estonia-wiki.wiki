@@ -21,6 +21,23 @@
 | <- <br> <- | 4.a.1 The system informs the user that the password is incorrect. <br> 4.a.2  The system prompts the user to re-enter loging credentials or use "forgot password" option. (UC-4.4: User Account Management - Reset Password) |
 | 4.b Account not registered.
 | <- <br> <- | 4.b.1 The system informs the user that the email is not associated with any account. <br> 4.b.2 The system provides a link to the sign-in and sign-up page, respectively. |
+| **Acceptance Tests** | | 
+| **Test 1**: Main flow | |
+| Test Description | Verify that user is able to log in. |
+| Steps | <ul><li>Navigate to Login Page.</li><li>Enter email and password of a test user and submit.</li></ul> |
+| Expected Outcome | Test user is logged in and redirected to the Home Page. | 
+| **Test 3**: Alternate Flow (Google/ Facebook login) | |
+| Test Description | Verify that login also works with Google/ Facebook. |
+| Steps | <ul><li>Navigate to Login Page.</li><li>Login via Google/ Facebook.</li></ul> |
+| Expected Outcome | The user is logged in and redirected to the Home Page. | 
+| **Test 3**: Alternate Flow (Invalid password) | |
+| Test Description | Verify that login only works with valid password. |
+| Steps | <ul><li>Navigate to Login Page.</li><li>Enter email of a test user and a false password, then submit.</li></ul> |
+| Expected Outcome | The user is prompted to re-enter login credentials or use "forgot password" option. | 
+| **Test 4**: Alternate Flow (Account not registered) | |
+| Test Description | Verify that system reacts as intended when the account is not registered yet. |
+| Steps | <ul><li>Navigate to Login Page.</li><li>Enter a new test user email and a random password.</li></ul> |
+| Expected Outcome | The user is informed that this account is not registered and links to the Login and Sign Up Page are provided. | 
 
 ## UC-4.2: Log Out
 | Use Case UC-4.2: | User Account Management - Log Out |
@@ -41,6 +58,15 @@
 | Flow of Events for Extensions (Alternate Scenarios): | |
 | 3.a Cancellation of logout | |
 | -> <br> <- | 3.a.1 The user cancels the logout. <br> 3.a.2 The system redirects the user to the previous page. |
+| **Acceptance Tests** | | 
+| **Test 1**: Main flow | |
+| Test Description | Verify that the user is able to log out of the system.|
+| Steps | <ul><li>Log in with a registered test user.</li><li>Click on logout button.</li><li>Confirm logout.</li></ul> |
+| Expected Outcome | The user is logged out and redirected to the previous page. | 
+| **Test 2**: Alternate Flow (Cancellation of logout) | |
+| Test Description | Verify that logout can be cancelled. |
+| Steps | <ul><li>Log in with a registered test user.</li><li>Click on logout button.</li><li>Cancel logout.</li></ul> |
+| Expected Outcome | The user is redirected to the previous page. | 
 
 ## UC-4.3: Updating Profile Information
 | Use Case UC-4.3: | User Account Management - Updating Profile Information |
@@ -63,6 +89,15 @@
 | Flow of Events for Extensions (Alternate Scenarios): | |
 | 5.a Cancellation of update | |
 | -> <br> <- | 5.a.1 The user cancels updating the profile information. <br> 5.a.2 The system displays the unchanged profile page. |
+| **Acceptance Tests** | | 
+| **Test 1**: Main flow | |
+| Test Description | Verify that a user is able to change their first or last name on the Profile Page. |
+| Steps | <ul><li>Log in with a registered test user.</li><li>Navigate to the Profile Page.</li><li>Click on "change profile information".</li><li>Edit first name and last name and update.</li><li>Confirm update.</li></ul> |
+| Expected Outcome | The profile information is updated in the database and can be seen on the Profile Page. | 
+| **Test 2**: Alternate Flow (Cancellation of update) | |
+| Test Description | Verify that profile information update can be cancelled. |
+| Steps | <ul><li>Log in with a registered test user.</li><li>Navigate to the Profile Page.</li><li>Click on "change profile information".</li><li>Edit first name or last name and update.</li><li>Cancel update.</li></ul> |
+| Expected Outcome | Nothing is changed in the database and the Profile Page is shown. | 
 
 ## UC-4.4: Reset Password
 | Use Case UC-4.4: | User Account Management - Reset Password |
@@ -90,8 +125,25 @@
 | <- <br> -> | 3.a.1 The system prompts the user to update the email address <br> 3.a.2 The user updates the email adress in the corresponding field. <br> Continue with 2. |
 | 5.a User does not open link within 24 hours | |
 | <- | 5.a.1. The system keeps the old password in the database. |
-| 8.a Password not coinciding | |
-| <- <br> <- | 8.a.1 The system informs the user that passwords are not coinciding. <br> 8.a.2 The system prompts the user to adjust the passwords. |
+| 8.a Passwords not coinciding | |
+| <- <br> <- | 8.a.1 The system informs the user that passwords are not coinciding. <br> 8.a.2 The system prompts the user to adjust the passwords. 8.a.3 Continue with 8. |
+| **Acceptance Tests** | | 
+| **Test 1**: Main flow | |
+| Test Description | Verify that password can be updated. |
+| Steps | <ul><li>Login with registered test user, using a false password./li><li>Choose the "update password" option.</li><li>Confirm the email address</li><li>Open the link sent by email</li><li>Enter new password twice and submit.</li></ul> |
+| Expected Outcome | The user is logged in. The new password is saved to the database. | 
+| **Test 2**: Alternate Flow (User does not confirm email address) | |
+| Test Description | Verify that user can change the email they entered in the previous step. |
+| Steps | <ul><li>Login with registered test user, using a false password./li><li>Choose the "update password" option.</li><li>Press "Change email".</li><li>Enter correct email and submit.</li><li>Confirm email address</li></ul> |
+| Expected Outcome | The user receives an email for password reset via the confirmed email address. | 
+| **Test 3**: Alternate Flow (User does not open link within 24 hours) | |
+| Test Description | Verify that old password is kept in the database. |
+| Steps | <ul><li>Login with registered test user, using a false password./li><li>Choose the "update password" option.</li><li>Confirm the email address</li><li>Do not open the link sent by email</li></ul> |
+| Expected Outcome | Old password remains in the database. | 
+| **Test 4**: Alternate Flow (Passwords not coinciding) | |
+| Test Description | Verify that passwords can be changed if they do not coincide |
+| Steps | <ul><li>Login with registered test user, using a false password./li><li>Choose the "update password" option.</li><li>Confirm the email address</li><li>Open the link sent by email</li><li>Enter two different passwords and submit.</li></ul> |
+| Expected Outcome | The user is informed that passwords do not coincide and is prompted to re-enter the passwords. | 
 
 ## UC-4.5: Delete Account
 | Use Case UC-4.5: | User Account Management - Delete Account |
@@ -115,6 +167,15 @@
 | Flow of Events for Extensions (Alternate Scenarios): | |
 | 5.a Process termination by user | |
 | -> <br> <- | 5.a.1 The user cancels the deletion process. <br> 5.a.2 The system redirects the user to the profile page. |
+| **Acceptance Tests** | | 
+| **Test 1**: Main flow | |
+| Test Description | Verify that user account is deleted from the database. |
+| Steps | <ul><li>Log in with registered test user.</li><li>Navigate to Profile Page.</li><li>Click "delete account".</li><li>Confirm.</li></ul> |
+| Expected Outcome | Test user is deleted from the database and logged out from the website. The user is redirected to the Home Page. | 
+| **Test 2**: Alternate Flow (Process termination by user) | |
+| Test Description | Verify that account deletion can be stopped during the process. |
+| Steps | ul><li>Log in with registered test user.</li><li>Navigate to Profile Page.</li><li>Click "delete account".</li><li>Cancel..</li></ul> |
+| Expected Outcome | User account is kept and user is redirected to Home Page. | 
 
 ## UC-4.6: Change Password
 | Use Case UC-4.6: | User Account Managment - Change Password |
@@ -141,3 +202,12 @@
 | <- <br> <- | 6.a.1 The system informs the user that passwords are not coinciding. <br> 6.a.2 The system prompts the user to adjust the passwords. |
 | 7.a Process cancellation | |
 | -> <br> <- | 7.a.1 The user cancels the process. <br> 7.a.2 The system closes the password form. |
+| **Acceptance Tests** | | 
+| **Test 1**: Main flow | |
+| Test Description | Verify that user is able to change their password. |
+| Steps | <ul><li>Log in with registered test user.</li><li>Navigate to Profile Page.</li><li>Click "change password".</li><li>Type in new password twice.</li><li>Confirm.</li></ul> |
+| Expected Outcome | The new password replaces the old one in the database. | 
+| **Test 2**: Alternate Flow (Passwords do not coincide) | |
+| Test Description | Verify that system intervenes when entered passwords differ. |
+| Steps | <ul><li>Log in with registered test user.</li><li>Navigate to Profile Page.</li><li>Click "change password".</li><li>Type in two differing passwords.</li></ul> |
+| Expected Outcome | The system shows "Passwords do not coincide. Please adjust passwords.". | 
