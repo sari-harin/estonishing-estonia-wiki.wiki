@@ -26,7 +26,7 @@
 | Test Description | Verify that user is able to log in. |
 | Steps | <ul><li>Navigate to Login Page.</li><li>Enter email and password of a test user and submit.</li></ul> |
 | Expected Outcome | Test user is logged in and redirected to the Home Page. | 
-| **Test 3**: Alternate Flow (Google/ Facebook login) | |
+| **Test 2**: Alternate Flow (Google/ Facebook login) | |
 | Test Description | Verify that login also works with Google/ Facebook. |
 | Steps | <ul><li>Navigate to Login Page.</li><li>Login via Google/ Facebook.</li></ul> |
 | Expected Outcome | The user is logged in and redirected to the Home Page. | 
