@@ -3,7 +3,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-8.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
 | Related Issues: | #15, #42, #84, #85 |
-| Related Desings: | |
+| Related Desings: | [My Trips Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#my-trips-page-under-profile) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to create a new trip containing some selected bookmarks. |
 | Participating Actors: | None |
@@ -20,14 +20,14 @@
 | 5.a No activity chosen | |
 | <- | 5.a.1 The system creates a trip with no activities.|
 | 5.b Process cancellation by user | |
-| -> <br> <- | 5.b.1 The user cancels the process. <br> 5.b.2 The system closes the dialogue and returns to the My Trips page |
+| -> <br> <- | 5.b.1 The user cancels the process. <br> 5.b.2 The system closes the dialogue and returns to the My Trips page. |
 
 ## UC-8.2: Mark Trip as Done
 | Use Case UC-8.2: | Planning and Building Trips - Mark Trip as Done |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-8.2](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
 | Related Issues: | #15, #43, #84, #85 |
-| Related Desings: | | 
+| Related Desings: | [My Trips Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#my-trips-page-under-profile) | 
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to distinguish between past and planned trips on the My Trips page. |
 | Participating Actors: | None |
@@ -47,7 +47,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-8.3](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
 | Related Issues: | #15, #44, #84, #85 |
-| Related Desings: | |
+| Related Desings: | [Plan a Trip Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#plan-a-trip-page) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to plan the route for a trip using Google Maps. |
 | Participating Actors: | Google Maps |
@@ -67,7 +67,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-8.4](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
 | Related Issues: | #15, #87, #84, #85 |
-| Related Designs: | |
+| Related Designs: | [My Trips Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#my-trips-page-under-profile) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to remove a planned trip from the My Trips page. |
 | Participating Actors: | None |
@@ -87,7 +87,7 @@
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-8.5](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
 | Related Issues: | #15, #88, #84, #85 |
-| Related Designs: | |
+| Related Designs: | [My Trips Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#my-trips-page-under-profile) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to remove an activity from a planned trip. |
 | Participating Actors: | None |
