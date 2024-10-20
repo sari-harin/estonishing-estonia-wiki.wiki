@@ -2,7 +2,8 @@
 | Use Case UC-9.1: | User Experience - Seeing a Picture for Each Activity |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-9.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #45 |
+| Related Issues: | #15, #45, #75, #76  |
+| Related Designs: | [Detailed Activity View Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#detailed-view-activity) |
 | Initiating Actor:  | User |
 | Actor's Goal: | Displaying a picture of the activity on the respective detailed view page of the activity. |
 | Participating Actors: | None |
@@ -19,7 +20,8 @@
 | Use Case UC-9.2: | User Experience - Changing Languages |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-9.2](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #46  |
+| Related Issues: | #15, #46 |
+| Related Designs: | [Any Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs) |
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to select a language to change to. |
 | Participating Actors: | None |
@@ -35,7 +37,8 @@
 | Use Case UC-9.3: | User Experience - Most Popular Activities |
 | ---------------- | -------------------------- |
 | Related Requirements: | [FR-9.3](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Functional-requirements---High-level#should-have) |
-| Related Issues: | #15, #47  |
+| Related Issues: | #15, #47 |
+| Related Designs: | [Home Page](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Designs#home-page) | 
 | Initiating Actor:  | User |
 | Actor's Goal: | The user wants to see 10 most popular activities on the home page. |
 | Participating Actors: | User |
