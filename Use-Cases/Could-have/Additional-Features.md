@@ -11,7 +11,7 @@
 | Postconditions: | The user is able to view detailed information about the city's tram lines and stops. |
 | Flow of Events for Main Success Scenario: | |
 | -> | 1. The user navigates to the website. |
-|| 2. The user clicks on the “Tram Lines” link in the top bar navigation. |
+|| 2. The user clicks on the “Tram Adventures” link in the top bar navigation. |
 | <- | 3. The system displays a page with detailed tram information, including tram routes and stops |
 | Flow of Events for Extensions (Alternate Scenarios): | |
 | 2.a The user tries to access tram information on a mobile device. | |
