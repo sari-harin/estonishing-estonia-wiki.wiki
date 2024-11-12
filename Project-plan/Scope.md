@@ -82,10 +82,10 @@
 
 ### Tasks
 
-* Backend and frontend development for activity viewing and user account management.
-* Implement bookmark management for saving and organizing activities.
-* Create additional use cases for bookmarks and viewing activities.
-* Conduct testing and validation for completed features.
+* Backend and frontend development for activity viewing. #75, #76
+* Backend and frontend development for user account management. #77, #78
+* Implement bookmark management for saving and organizing activities.#79, #80
+* Conduct testing and validation for completed features. #81
 
 ### Deliverables:
 * Functional modules for viewing activities and account management.
@@ -115,15 +115,15 @@ clean up.
 
 ### Tasks:
 1. Recommendation Engine:
-   - Task 1.1: Backend Development for Basic Recommendations
-   - Task 1.2: Frontend Development for Recommendations
+   - Task 1.1: Backend Development for Basic Recommendations #82
+   - Task 1.2: Frontend Development for Recommendations #83
 
 2. Planning and Building Trips:
-   - Task 2.1: Backend for Trip Planning
-   - Task 2.2: Frontend for Trip Planner
+   - Task 2.1: Backend for Trip Planning #84
+   - Task 2.2: Frontend for Trip Planner #85
 
 3. Ratings System:
-   - Task 3.1: Backend and Frontend Development for Ratings
+   - Task 3.1: Backend and Frontend Development for Ratings #86
 
 4. User Experience Enhancements:
    - Task 4.1: Language support and homepage activities.
