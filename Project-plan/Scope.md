@@ -96,21 +96,34 @@
 **Goal**: The goals of this iteration are to inalize all functionalities, to implement remaining features, to conduct thorough testing, and to 
 clean up.
 
+### **Update Notice (18.11.24)**
+
+This scope has been updated to match the current progress of the project. Changes were made to focus on completing the most important features within the available time. Some planned features were removed due to time limits.
+
+
 ### User Stories / Use Cases to Implement:
 1. Recommendation Engine (Basic Version)
    - As a user, I want to specify qualifiers to receive personalized recommendations.
    
-2. Planning and Building Trips
-   - As a registered user, I want to plan and view trips, as well as add activities.
-
-3. Ratings
-   - As a registered user, I want to rate an activity and mark stories that I like.
-
-4. User Experience Enhancements
-   - Implement **language choice** between English, Estonian, and Finnish.
+2. Bookmarks Management
+   - As a registered user, I want to mark favorite activities and view them later.
+ 
+3. User Experience Enhancements
    - View **most popular activities** on the homepage.
 
-5. Additional Features
+### **User Stories Removed from Scope:**
+
+1. Planning and Building Trips
+   - As a registered user, I want to plan and view trips, as well as add activities.
+
+2. Ratings
+   - As a registered user, I want to rate an activity and mark stories that I like.
+
+3. User Experience Enhancements
+   - Implement **language choice** between English, Estonian, and Finnish.
+
+
+4. Additional Features
    - Access to **podcasts**, **FAQ**, and **tram adventures**.
 
 ### Tasks:
@@ -118,17 +131,21 @@ clean up.
    - Task 1.1: Backend Development for Basic Recommendations #82
    - Task 1.2: Frontend Development for Recommendations #83
 
-2. Planning and Building Trips:
-   - Task 2.1: Backend for Trip Planning #84
-   - Task 2.2: Frontend for Trip Planner #85
+2. Bookmarks:
+   - Backend and frontend development for bookmarks functionality #79, #80
+   - _**This task is carried over from 3rd iteration.**_
 
-3. Ratings System:
-   - Task 3.1: Backend and Frontend Development for Ratings #86
+3. Testing:
+   - Conduct testing and validation for completed features. #81 
+   - _**This task is carried over from 3rd iteration.**_
 
-4. User Experience Enhancements:
-   - Task 4.1: Language support and homepage activities.
+4. UI and Content Finalization:
+   - Ensure the design is consistent with mockups and integrate collected content. #95 
+
+
 
 ### Deliverables:
-- Fully functional system with core, should-have, and additional features.
-- Testing reports, release notes, and updated documentation.
+- Fully functional system with core features.
+- Testing reports covering automated, internal acceptance, performance, and usability testing. 
+- Release notes, and updated documentation.
 - Final presentation and handover of the product to the customer.
