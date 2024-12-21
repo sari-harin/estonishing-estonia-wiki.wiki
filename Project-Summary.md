@@ -70,6 +70,23 @@ In the end, I tidied up the repository to make it presentable and useful for fur
 
 
 ### Harin
+1. What went well
+We had a good and immediate communication and regular team meeting and working. All member of the team worked for their role successfully and also we could help each other's problems with tasks.
+Also with Anna's support, our team could get client's feedback regularly.
+
+In project development process, I worked for Lead Programmer, Requirements Engineer, Tester. I made detailed contents for maun User cases and also went through for the user stories.
+In design and coding step, I implemented design into the frontend code. Also I worked for overall frontend fuctions and pages.
+In test step, I wrote a code for testing frontend components and use cases.
+
+2. What should have been done differently
+a. Team and Collaboration
+Maybe we could have another platform that can make conversation with the customer, but with current platform(Gmail), it was enough to get feedback.
+
+b. Project development process
+Maybe we could work mor for testing step.
+
+3. What we learnt
+I could learn skills about doing a team project and making a conversation with a person who works for another field. Also, I could learn some skills to manage my limited time.
 
 ### Theo
 **What went well**
