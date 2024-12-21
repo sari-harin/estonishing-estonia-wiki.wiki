@@ -1,3 +1,5 @@
+Features that are already implemented were tested manually. The results are presented in the following.
+
 ## TC-1: Filtering and Search for Activities - Send Search Request 
 Related Use Case: [UC-1.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Use-Cases/Must-have/Filtering-and-Search-for-Activities#uc-11-send-search-request)
 | Test inputs | Expectations | Actual result | Fix needed? |
