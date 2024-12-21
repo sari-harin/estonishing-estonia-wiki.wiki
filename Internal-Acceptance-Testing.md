@@ -37,6 +37,33 @@ Related Use Case: [UC-2.2](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-
 Related Use Case: [UC-2.3](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Use-Cases/Must-have/Viewing-Activities#uc-23-location)
 | Test inputs | Expectations | Actual result | Fix needed? |
 | ------ | ------ | ------ | ------ |
+| **Test 6.1: Main flow** <br> Submit a search request. Click on one of the activities. | The location is shown on the detailed view page of the activity. | As expected. | - |
+| **Test 6.2: No location available** <br> Submit a search request and click on an activity without location. | The system displays "not available" in the location section of the detailed activity view. | No activity without location found. | - |
+
+## TC-7: Account Creation - Sign Up 
+Related Use Case: [UC-3.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Use-Cases/Must-have/Account-Creation#uc-31-sign-up)
+| Test inputs | Expectations | Actual result | Fix needed? |
+| ------ | ------ | ------ | ------ |
+| **Test 7.1: Main flow** <br> On sign up page, enter first name=John, last name=Doe, email=john.doe@gmail.com and choose password “Qwert123!”. Retype password, accept terms of use and click “Sign up”. | User is signed up successfully. Redirection to home page. | As expected. | - | 
+| **Test 7.2: Facebook registration** <br> On the sign up page, click on the Facebook icon. Sign up with a valid Facebook account. | User is signed up successfully. Redirection to home page. | Fails because Facebook app is not active. | YES | 
+| **Test 7.3: Google registration** <br> On the sign up page, click on the Google icon. Sign up with a valid Google account. | User is signed up successfully. Redirection to home page. | As expected. | - | 
+| **Test 7.4: Password does not meet requirements** <br> On sign up page, enter first name=John, last name=Doe, email=john.doe@gmail.com and choose password “Qwert”. Retype password, accept terms of use and click “Sign up”. | The user is prompted to choose a new password and is able to refill the password field. | As expected. | - |
+
+## TC-8: User Account Managment - Log In 
+Related Use Case: [UC-4.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Use-Cases/Must-have/User-Account-Management#uc-41-log-in)
+| Test inputs | Expectations | Actual result | Fix needed? |
+| ------ | ------ | ------ | ------ |
+| **Test 8.1: Main flow** <br> Navigate to Login Page. Enter email=john.doe@gmail.com and password=Qwert123! and submit. | Test user is logged in and redirected to the Home Page. | As expected. | - |
+| **Test 8.2: Test 2: Google/ Facebook login** <br> Navigate to Login Page. Login via Google/ Facebook. | The user is logged in and redirected to the Home Page. | Fails for both Google and Facebook. | YES |
+| **Test 8.3: Invalid password** <br> Navigate to Login Page. Enter email=john.doe@gmail.com and password=Qwert and submit. | System notifies the user that password is invalid. | As expected. | - |
+| **Test 8.4: Account not registered** <br> Navigate to Login Page. Enter email=john.doe2@gmail.com and password=Qwert and submit. | System notifies the user that email is invalid. | As expected. | - |
+
+## TC-9: Privacy/ Security - View Privacy Policy
+Related Use Case: [UC-5.1](https://gitlab.ut.ee/hanna.junk/estonishing-estonia/-/wikis/Use%20Cases/Must%20have/Privacy%20Security#uc-51-view-privacy-policy)
+| Test inputs | Expectations | Actual result | Fix needed? |
+| ------ | ------ | ------ | ------ |
+| **Test 9.1: Main flow** <br> Click on "Privacy policy" / "terms of use" from the Sign Up Page. | Privacy policy/ terms of use is shown. | As expected. | - |
+
 
 
 
