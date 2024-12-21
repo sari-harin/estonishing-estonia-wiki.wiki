@@ -47,3 +47,25 @@ In the end, I tidied up the repository to make it presentable and useful for fur
 ### Harin
 
 ### Theo
+**What went well**
+
+Good communication during all the semester between us. Everyone fulfilled its role correctly so that teamwork was efficient. 
+
+**What should have been done differently**
+
+Nothing to say about team and collaboration part. 
+
+For development process: 
+- Create a Docker configuration: it should have been much easier for the local installation and setup (dependencies) for our website, but I discovered how works Docker only at the end of the semester. 
+- Use environment variables since the beginning: in order to simplify the switch configuration between local and server, I would have preferred to define environment variables since the beginning rather than hard coded parts. Because of that, we lost a certain amount of time to always switch the configuration with replacing hard coded parts in every files. 
+- Use Node backend components: for the Sign Up feature, I first started to create php files, in a very standard manner. It took me more than a whole week of work to make it work, because I didn’t know anything about that. Afterwards, I discovered Node components which were much easier to use (especially for the connection with frontend). 
+
+**What I learnt**
+
+As for me, all were completely new in this course. That is why I struggled a lot, but I have at the same time learned plenty of things, especially technically (Gitlab repository, Nodejs, React, creating a server and hosting a website on it…). It was also the first time I worked for a client, so it was nice to experience how to work in this context. 
+
+
+Summary Théo:
+
+During the project, I mostly worked on the technical stuff of the website. It was a risky bet since I have never experienced that beforehand, but I wanted to take the opportunity to improve my technical skills. That is the reason why it was extremely difficult for me at the beginning to understand how all the things worked. However, it became more and more easier along the semester. Some tasks took me more than a week to achieve during the first half of classes, whereas it only took a few hours to complete at the end. In this way, I understood that I really improved my technical skills, so that my goal has been reached. 
+It was also the first time I worked for a client, so it was nice to experience how to work in this context. If I had to do this again, things would definitely go much faster than what it was this semester. 
