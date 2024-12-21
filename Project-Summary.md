@@ -41,3 +41,9 @@ I also implemented unit tests for user account management. On top of that, I set
 
 In the last iteration, I started implementing the basic recommendation engine, including cookie management for storing searches in the browser. Unfortunately, it only worked locally and was not deployed on the webserver.
 In the end, I tidied up the repository to make it presentable and useful for further work on the project.
+
+### Anna
+
+### Harin
+
+### Theo
