@@ -43,6 +43,31 @@ In the last iteration, I started implementing the basic recommendation engine, i
 In the end, I tidied up the repository to make it presentable and useful for further work on the project.
 
 ### Anna
+1. Project management
+     - As the project manager, I made sure the team stayed organized and productive throughout the development process.
+     - Coordinated team meetings to encourage collaboration and track progress.
+     - Managed the team’s workflow, clarified tasks when needed and motivated team members to stay on schedule and complete their assignments.
+     - Actively tracked the progress of the project to make sure we met deadlines and addressed any delays or blocks.
+
+2. Client communication
+     - Maintained regular communication with the clients to gather feedback and clarify requirements.
+     - Presented the team’s progress to the clients during meetings and demo sessions.
+     - Acted as the main point of contact, ensuring that the clients were informed about project updates and addressing any concerns.
+
+3. Requirements engineering
+     - Contributed to the creation of requirements and use cases by getting information from the clients about their needs and expectations for the platform.
+     - Collaborated with the team to analyze and specify features, ensuring they were aligned with the project goals.
+
+4. Design
+     - Developed the design prototype of the website.
+      ![image](uploads/35347f4d1bea8be9c5de614b96347096/image.png){width=729 height=338}
+
+5. Manual testing
+     - Conducted manual testing of the platform 
+     - Checked for design inconsistencies and overall usability.
+     - Reported bugs and issues to the team for resolution and ensured they were fixed.
+
+
 
 ### Harin
 
