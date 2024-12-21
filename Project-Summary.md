@@ -1,4 +1,35 @@
-TODO
+## What went well
+### a. Team and Collaboration
+- Communication: We agreed on means of communication in the beginning and used these regularly and effectively. We met every week in person to update each other on the progress and to discuss and assign tasks. The communication with the customer was mainly conducted by our project manager. The customers were satisfied with it. 
+- Roles and responsibilities: Clear roles were defined and tasks were distributed based on individual strengths.
+- Goal Alignment: Shared objectives were established and every team member was aligned with the project’s vision and goals.
+- Time management: We coordinated schedules, met most of the deadlines, and managed shared timelines effectively.
+
+### b. Project development process
+- Requirements Engineering: We used elicitation techniques (e.g., personas, interviews with the customer), which provided comprehensive and accurate requirements for the project. The personas and scenarios created during this stage helped us deeply understand user needs and align them with project goals. Collaborating with stakeholders ensured no critical requirement was overlooked, and feedback loops allowed for early corrections. Breaking requirements into user stories helped streamline the development process. We documented use cases to ensure that both functional and non-functional requirements were thoroughly addressed, serving as a foundation for testing and design. The prioritization of requirements using a MoSCoW (Must, Should, Could, Won’t) matrix helped focus on high-value features early.
+- Design: Creating interactive mockups and wireframes (using tools like Figma) enabled rapid visualization of the UI/UX, gathering customer feedback quickly. The database schema design was based on use case requirements and user stories, ensuring a robust structure that scaled with our data needs. Frequent iterations between design and requirements ensured consistency and alignment, especially for changes introduced during development.
+- Coding and Testing: We broke coding tasks into manageable modules, ensuring incremental progress and reduced complexity. We tried to adopt coding standards. We tried to implement at least unit tests for the core features.
+
+## What should have been done differently
+### a. Team and Collaboration
+- Communication: We could have informed the customer more often about our progress by showing them the current working versions of the website. For that, dates for version delivery would have improved the process.
+- Roles and responsibilities: The distribution of workload to each member was also distributed across iterations (requirement engineers and designers mainly worked in the first iterations, lead programmers worked more in the last iterations). There could have been more participation of some members in the respective iterations.
+- Time management: Some deadlines were not met, so a better time management would have increased the satisfaction with the process.
+
+### b. Project development process
+- In general, we struggled with delivering the scope that was agreed upon with the customers. A better and clearer distribution of work could have helped.
+- Coding and Testing: next time, we could try to apply test-driven development to improve code quality and reduce debugging time later. Also, regular code reviews could have improved effectiveness and thoroughness. Testing could have also been expanded to integration and end2end tests.
+
+## What we learnt
+- Coding skills: it was the first time for all of us to set up our own website with javascript and React/ Node.js. In the process, we learnt how to deploy a website including a database via a remote webserver. Part of it was setting up automated pipelines for deployment.
+- Collaboration and communication: it was interesting to see how projects with real customers work. We learnt how to manage customer contact professionally. We also learnt how to use Gitlab effectively for documentation and code management.
+- Time Management: We improved our planning, scheduling, and meeting deadlines within sprints. We also learnt how to prioritize tasks effectively to balance scope, quality, and deadlines.
+- Domain-specific knowledge: Understanding stakeholder’s needs in the tourism sector in Estonia.
+- Other skills: We adapted to new tools and technologies.
+
+## Customer’s opinion
+- Overall feedback: the customers highlighted our good organization and clear communication, but pointed out again that we couldn’t deliver everything in the scope.
+- Future intentions and agreements: We will handover the source code in a compressed folder, with documentation and installation tutorial present. There are minor changes requested concerning the implemented features that we could not manage to resolve until the deadline unfortunately. 
 
 ## Member summaries
 ### Hanna
