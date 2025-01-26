@@ -70,23 +70,29 @@ In the end, I tidied up the repository to make it presentable and useful for fur
 
 
 ### Harin
-1. What went well
-We had a good and immediate communication and regular team meeting and working. All member of the team worked for their role successfully and also we could help each other's problems with tasks.
-Also with Anna's support, our team could get client's feedback regularly.
+I worked for Lead Programmer, Requirements Engineer, and Tester.
 
-In project development process, I worked for Lead Programmer, Requirements Engineer, Tester. I made detailed contents for maun User cases and also went through for the user stories.
-In design and coding step, I implemented design into the frontend code. Also I worked for overall frontend fuctions and pages.
-In test step, I wrote a code for testing frontend components and use cases.
+Lead Programmer
+- Worked as the main frontend developer: Implement pages designed by the team exactly as they were on the web.
+- Immediately incorporated customer feedback provided by the project manager.
+- Communicate effectively within the team, and helped fellow programmers resolve any errors they encountered.
+- During peer reviews, primarily conduct code reviews for other team.
+- Review code from other team members and identify errors.
 
-2. What should have been done differently
-a. Team and Collaboration
-Maybe we could have another platform that can make conversation with the customer, but with current platform(Gmail), it was enough to get feedback.
+Requirements Engineer
+- Make and document about one of the main user cases
+- Review and make revisions to the user stories, and performed classification tasks.
+- Based on meetings with the client, provide suggestions on what could be developed within the relatively short project timeline and what might be difficult to develop, offering compromise solutions.
 
-b. Project development process
-Maybe we could work mor for testing step.
+Tester
+- Write test codes related to the frontend and use cases.
 
-3. What we learnt
-I could learn skills about doing a team project and making a conversation with a person who works for another field. Also, I could learn some skills to manage my limited time.
+Tasks
+- Managed GitLab issues.
+- Provide guidance to team members on how to use GitLab(clone repository, tokens...).
+- Collaborate with the team to design the overall architecture of the project.
+- Server security management (minor responsibility).
+
 
 ### Theo
 **What went well**
